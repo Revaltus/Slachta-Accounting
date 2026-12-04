@@ -13,6 +13,7 @@ secondary_keywords: ["asset allocation strategy", "portfolio diversification", "
 canonical_url: https://www.slachtacpa.com/resources/strategically-balancing-your-investment-portfolio-why-set-it
 schema_markup: "FAQPage"
 answer_block: "A balanced investment portfolio benefits from ongoing review, not a one-time setup, because market gains and losses shift your asset allocation over time. Rebalancing decisions should consider capital gains tax timing, retirement account status, and business income, which is where our firm can coordinate with your financial advisor."
+faq_block: [{"question":"How often should I review and rebalance my investment portfolio?","answer":"Many financial professionals suggest reviewing your allocation at least once a year and after major life or business events. A written trigger, such as a drift range you set with your financial advisor, makes follow-through easier. Business owners may also want to review before selling appreciated assets, since tax timing can matter."},{"question":"Does rebalancing always create a taxable event?","answer":"Not always. Selling appreciated investments in a taxable brokerage account can have tax consequences, while trades inside retirement accounts such as a 401(k) or IRA generally do not create a current tax bill. Rules vary by situation, so it helps to review your plan with our firm and your advisor first."},{"question":"What is the difference between asset allocation and diversification?","answer":"Asset allocation is how your portfolio is split among broad categories such as stocks, bonds, and cash. Diversification is how spread out you are within each category, across sectors, company sizes, and regions. A portfolio can be diversified within stocks and still be out of balance overall."},{"question":"Why does risk tolerance change for business owners?","answer":"Your business is already a concentrated investment in one industry and market. As your business grows, takes on financing, or approaches a transition, your comfort with portfolio risk may change too. Revisiting your risk tolerance regularly helps your investments complement your business rather than duplicate its risks."},{"question":"Who handles rebalancing, our firm or my financial advisor?","answer":"Your financial advisor typically selects investments and executes trades. Our firm can help by looking at the tax side, including capital gains timing, retirement contributions, and business income, so recommendations fit your broader picture. We coordinate with your advisor with your permission."},{"question":"How can our firm help with personal financial planning?","answer":"Our team supports business owners with personal financial planning, long-term care planning, retirement plan evaluation, cash flow management, and budgeting. We collaborate with your financial advisor so decisions about your business and your personal finances work together."}]
 ---
 
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
@@ -67,3 +68,24 @@ Our team can coordinate with your financial advisor, with your permission, on th
 If you'd like to look at your investments alongside your tax picture, [schedule a planning conversation with our team](/contact). We'll work with you and your financial advisor so both sides are considered together.
 
 *This article is for general informational purposes only and is not tax, legal, or investment advice. Tax laws and regulations change, and every situation is different. Examples are hypothetical. Please consult a qualified professional about your specific circumstances.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How often should I review and rebalance my investment portfolio?**
+A: Many financial professionals suggest reviewing your allocation at least once a year and after major life or business events. A written trigger, such as a drift range you set with your financial advisor, makes follow-through easier. Business owners may also want to review before selling appreciated assets, since tax timing can matter.
+
+**Q: Does rebalancing always create a taxable event?**
+A: Not always. Selling appreciated investments in a taxable brokerage account can have tax consequences, while trades inside retirement accounts such as a 401(k) or IRA generally do not create a current tax bill. Rules vary by situation, so it helps to review your plan with our firm and your advisor first.
+
+**Q: What is the difference between asset allocation and diversification?**
+A: Asset allocation is how your portfolio is split among broad categories such as stocks, bonds, and cash. Diversification is how spread out you are within each category, across sectors, company sizes, and regions. A portfolio can be diversified within stocks and still be out of balance overall.
+
+**Q: Why does risk tolerance change for business owners?**
+A: Your business is already a concentrated investment in one industry and market. As your business grows, takes on financing, or approaches a transition, your comfort with portfolio risk may change too. Revisiting your risk tolerance regularly helps your investments complement your business rather than duplicate its risks.
+
+**Q: Who handles rebalancing, our firm or my financial advisor?**
+A: Your financial advisor typically selects investments and executes trades. Our firm can help by looking at the tax side, including capital gains timing, retirement contributions, and business income, so recommendations fit your broader picture. We coordinate with your advisor with your permission.
+
+**Q: How can our firm help with personal financial planning?**
+A: Our team supports business owners with personal financial planning, long-term care planning, retirement plan evaluation, cash flow management, and budgeting. We collaborate with your financial advisor so decisions about your business and your personal finances work together.
