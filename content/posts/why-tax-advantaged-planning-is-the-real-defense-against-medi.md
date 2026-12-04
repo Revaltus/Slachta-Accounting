@@ -13,6 +13,7 @@ secondary_keywords: ["HSA tax benefits", "medical expense tax deduction", "emerg
 canonical_url: https://www.slachtacpa.com/resources/why-tax-advantaged-planning-is-the-real-defense-against-medi
 schema_markup: "FAQPage"
 answer_block: "Planning for unexpected medical expenses means pairing a cash reserve with tax-advantaged tools: contributing to an HSA where eligible, using an FSA for predictable costs, and keeping organized records so you can evaluate the itemized medical deduction in a heavy medical year. Confirm current limits and thresholds at irs.gov."
+faq_block: [{"question":"How much should I keep in an emergency fund for medical bills?","answer":"A useful starting point is your health plan's out-of-pocket maximum, since that is the most the plan requires you to pay in a covered year. The right reserve also depends on your income, other obligations, and risk comfort. Our firm can help you think through a target that fits your broader financial plan."},{"question":"Can I use HSA funds for a medical bill from a previous year?","answer":"Generally, yes, as long as the expense was incurred after the HSA was established and was not reimbursed elsewhere. Keep documentation showing the expense was qualified, since the IRS may ask for it. See IRS Publication 969 for the current rules."},{"question":"Do I need to itemize every year to benefit from the medical expense deduction?","answer":"No. You can choose each year whether to itemize or take the standard deduction. In a year with heavy medical costs, itemizing may be worth comparing. Review IRS Publication 502 for current rules and the applicable AGI threshold."},{"question":"What happens to unused FSA funds at the end of the year?","answer":"Unused FSA funds are generally forfeited, unless your employer's plan offers a limited grace period or carryover permitted by the IRS. The options vary by plan, so check your plan document well before year end."},{"question":"What is the difference between an HSA and an FSA?","answer":"An HSA requires a qualifying high-deductible health plan, belongs to you, and its balance carries over from year to year. An FSA is tied to an employer plan, is generally designed for predictable costs, and often has use-it-or-lose-it rules. Both offer pre-tax benefits."},{"question":"Can business owners offer HSA contributions to employees?","answer":"Employers can generally contribute to eligible employees' HSAs, and contributions are typically coordinated through payroll. Rules apply to eligibility and comparability, so review current IRS guidance. Our firm can help with the tax and payroll side of plan design."},{"question":"Which medical expenses can count toward the itemized deduction?","answer":"Qualified unreimbursed medical and dental expenses can include more than hospital bills, such as certain travel to appointments and some long-term care costs. Eligibility depends on the circumstances, so review IRS Publication 502 for the current list and rules."},{"question":"How often should I review my medical expense planning?","answer":"Review it every year, ideally before the plan year begins. Health plan options, IRS limits, and your own circumstances can change. A regular review helps keep your HSA, FSA, and tax strategy aligned. Our firm is glad to help."}]
 ---
 
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
@@ -66,3 +67,30 @@ None of this is a one-time decision. Health plan elections, HSA contributions, a
 If you'd like your HSA, FSA, and deduction strategy coordinated with your cash flow and long-term plans, [schedule a medical expense planning conversation with our firm](/contact). We'll walk through what fits your situation.
 
 *This article is for general informational purposes only and is not tax, legal, or financial advice. Tax rules, limits, and thresholds change, and individual circumstances vary. Please confirm current requirements at irs.gov and consult with a qualified professional before making decisions.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much should I keep in an emergency fund for medical bills?**
+A: A useful starting point is your health plan's out-of-pocket maximum, since that is the most the plan requires you to pay in a covered year. The right reserve also depends on your income, other obligations, and risk comfort. Our firm can help you think through a target that fits your broader financial plan.
+
+**Q: Can I use HSA funds for a medical bill from a previous year?**
+A: Generally, yes, as long as the expense was incurred after the HSA was established and was not reimbursed elsewhere. Keep documentation showing the expense was qualified, since the IRS may ask for it. See IRS Publication 969 for the current rules.
+
+**Q: Do I need to itemize every year to benefit from the medical expense deduction?**
+A: No. You can choose each year whether to itemize or take the standard deduction. In a year with heavy medical costs, itemizing may be worth comparing. Review IRS Publication 502 for current rules and the applicable AGI threshold.
+
+**Q: What happens to unused FSA funds at the end of the year?**
+A: Unused FSA funds are generally forfeited, unless your employer's plan offers a limited grace period or carryover permitted by the IRS. The options vary by plan, so check your plan document well before year end.
+
+**Q: What is the difference between an HSA and an FSA?**
+A: An HSA requires a qualifying high-deductible health plan, belongs to you, and its balance carries over from year to year. An FSA is tied to an employer plan, is generally designed for predictable costs, and often has use-it-or-lose-it rules. Both offer pre-tax benefits.
+
+**Q: Can business owners offer HSA contributions to employees?**
+A: Employers can generally contribute to eligible employees' HSAs, and contributions are typically coordinated through payroll. Rules apply to eligibility and comparability, so review current IRS guidance. Our firm can help with the tax and payroll side of plan design.
+
+**Q: Which medical expenses can count toward the itemized deduction?**
+A: Qualified unreimbursed medical and dental expenses can include more than hospital bills, such as certain travel to appointments and some long-term care costs. Eligibility depends on the circumstances, so review IRS Publication 502 for the current list and rules.
+
+**Q: How often should I review my medical expense planning?**
+A: Review it every year, ideally before the plan year begins. Health plan options, IRS limits, and your own circumstances can change. A regular review helps keep your HSA, FSA, and tax strategy aligned. Our firm is glad to help.
