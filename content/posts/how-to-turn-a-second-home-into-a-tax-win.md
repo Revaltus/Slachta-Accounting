@@ -13,6 +13,7 @@ secondary_keywords: ["second home vs investment property", "renting out a second
 canonical_url: https://www.slachtacpa.com/resources/how-to-turn-a-second-home-into-a-tax-win
 schema_markup: "FAQPage"
 answer_block: "Under IRS rules, if you rent your second home for 14 days or fewer per year, the rental income generally isn't reportable and you may keep standard mortgage interest and property tax deductions. Rent it more than 14 days, and your deductions and loss eligibility depend on how many days you personally used the property relative to rental days."
+faq_block: [{"question":"What is the IRS 14-day rule for a second home?","answer":"If you rent your second home for 14 days or fewer during the tax year, the rental income generally isn't reported on your return, and you may still itemize mortgage interest and property taxes as you would for a personal residence. IRS Tax Topic 415 and Publication 527 explain the details."},{"question":"Is renting out my vacation home considered a business?","answer":"Not automatically. Once you rent for more than 14 days, the income becomes reportable. Whether you can deduct a loss depends on how your personal-use days compare with your rental days and on passive activity rules. IRS Publication 527 and Publication 925 cover these tests."},{"question":"How does the IRS count personal use days?","answer":"Days generally count as personal use when you or a family member stay there, when others stay free or at a reduced rate, or when you swap the home with another owner. Days spent mainly on repairs and maintenance generally don't count, so keeping records helps."},{"question":"What is the difference between a second home and an investment property?","answer":"The IRS looks at how you use the property, not what you call it. A property with limited personal use is generally treated as a rental, which can allow fuller deductions and depreciation. More personal use generally limits deductions to rental income."},{"question":"Do I need to report rental income if I only rent a few weekends a year?","answer":"If total rental days stay at 14 or fewer for the year, the income generally isn't reported. Once you exceed 14 rental days, all of the rental income becomes reportable, including income from the first 14 days."},{"question":"What expenses can I deduct once rental income applies?","answer":"Common rental expenses include mortgage interest, property taxes, insurance, utilities, cleaning, maintenance, association dues, and depreciation on the structure. These are generally allocated between personal and rental use based on how the property was used during the year."},{"question":"Can a second home affect my business and retirement planning?","answer":"It can. A second home affects cash flow, budgeting, and estimated tax payments, and may influence retirement and savings decisions. Our firm can help you review the full picture and coordinate with your financial advisor."},{"question":"How can our firm help with second home taxes?","answer":"Our team can help you understand how your use pattern affects reporting, set up simple day-tracking and recordkeeping, and plan ahead for filing. We serve business owners and property owners in Minnesota, Wisconsin, and nationwide."}]
 ---
 
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
@@ -74,3 +75,30 @@ For owners who already handle quarterly estimates and business recordkeeping, a 
 If you're weighing a second home purchase, already renting one out, or want to understand which side of the 14-day line your property falls on, our team is here to help. We work with business owners and property owners across Minnesota, Wisconsin, and nationwide.
 
 [Schedule a second home tax review](/contact)
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is the IRS 14-day rule for a second home?**
+A: If you rent your second home for 14 days or fewer during the tax year, the rental income generally isn't reported on your return, and you may still itemize mortgage interest and property taxes as you would for a personal residence. IRS Tax Topic 415 and Publication 527 explain the details.
+
+**Q: Is renting out my vacation home considered a business?**
+A: Not automatically. Once you rent for more than 14 days, the income becomes reportable. Whether you can deduct a loss depends on how your personal-use days compare with your rental days and on passive activity rules. IRS Publication 527 and Publication 925 cover these tests.
+
+**Q: How does the IRS count personal use days?**
+A: Days generally count as personal use when you or a family member stay there, when others stay free or at a reduced rate, or when you swap the home with another owner. Days spent mainly on repairs and maintenance generally don't count, so keeping records helps.
+
+**Q: What is the difference between a second home and an investment property?**
+A: The IRS looks at how you use the property, not what you call it. A property with limited personal use is generally treated as a rental, which can allow fuller deductions and depreciation. More personal use generally limits deductions to rental income.
+
+**Q: Do I need to report rental income if I only rent a few weekends a year?**
+A: If total rental days stay at 14 or fewer for the year, the income generally isn't reported. Once you exceed 14 rental days, all of the rental income becomes reportable, including income from the first 14 days.
+
+**Q: What expenses can I deduct once rental income applies?**
+A: Common rental expenses include mortgage interest, property taxes, insurance, utilities, cleaning, maintenance, association dues, and depreciation on the structure. These are generally allocated between personal and rental use based on how the property was used during the year.
+
+**Q: Can a second home affect my business and retirement planning?**
+A: It can. A second home affects cash flow, budgeting, and estimated tax payments, and may influence retirement and savings decisions. Our firm can help you review the full picture and coordinate with your financial advisor.
+
+**Q: How can our firm help with second home taxes?**
+A: Our team can help you understand how your use pattern affects reporting, set up simple day-tracking and recordkeeping, and plan ahead for filing. We serve business owners and property owners in Minnesota, Wisconsin, and nationwide.
