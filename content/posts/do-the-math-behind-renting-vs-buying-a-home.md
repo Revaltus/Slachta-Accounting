@@ -73,9 +73,9 @@ The deduction can be a helpful benefit, particularly in the early years of a loa
 
 ## The opportunity cost of your down payment
 
-The money that goes into a down payment stops being liquid the moment you close. It's not available for a business opportunity, a market downturn buying opportunity, or an emergency without a home equity loan or a sale. For business owners already managing [a balanced investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it), a large home purchase is a portfolio decision as much as a housing decision, and it should be evaluated against your other allocations, not in isolation.
+Money used for a down payment is no longer liquid once you close. It is not readily available for a business opportunity or an unexpected expense without borrowing against the home or selling it. For business owners, a home purchase is a portfolio decision as well as a housing decision, and it is worth weighing against retirement savings and your other investments.
 
-This is where the emotional framing of homeownership causes the most financial damage. A down payment that stretches a household to its limit, leaving no reserve for maintenance or a slow month in a business, creates fragility that a rent payment usually doesn't. If a $12,000 roof repair would force a client to carry a balance on a credit card, that's a signal the numbers aren't ready yet, regardless of how the market is trending.
+It also helps to keep personal and business finances clearly separated, as the SBA recommends for small businesses, so a home purchase does not strain business cash flow. Consider a hypothetical household that uses nearly all its savings on a down payment and has little left for repairs or a slow month in the business. A larger reserve would give that household more breathing room and more options.
 
 ## Turning the decision into a financial plan
 
