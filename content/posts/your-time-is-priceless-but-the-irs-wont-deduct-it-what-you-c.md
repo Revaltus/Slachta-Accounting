@@ -7,24 +7,24 @@ image: volunteer-loading-donation-boxes.jpg
 image_alt: "Volunteer loading donation boxes into the trunk of a car after a nonprofit event"
 tags: ["tax deductions", "charitable giving", "individual tax"]
 meta_title: "Tax Deductions for Volunteering: What Actually Qualifies | Slachta Accounting"
-meta_description: "Learn which volunteer expenses are tax deductible under IRS rules, including charitable mileage, uniforms, and travel, plus what never counts."
+meta_description: "Learn which volunteer expenses may be tax deductible under IRS Publication 526, including charitable mileage, uniforms, supplies, and travel, plus what never counts."
 target_keyword: "tax deductions for volunteering"
 secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage deduction", "unreimbursed volunteer expenses", "IRS rules on charitable donations"]
 canonical_url: https://www.slachtacpa.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
-answer_block: "The IRS never lets you deduct the value of your time or services, but unreimbursed out-of-pocket costs connected to volunteer work, like mileage at 14 cents per mile, required uniforms, and travel away from home, are deductible if you itemize and keep proper records."
+answer_block: "The IRS does not let you deduct the value of your time or services, but unreimbursed out-of-pocket costs directly connected to volunteer work for a qualified organization, such as charitable mileage, required uniforms, supplies, and qualifying travel away from home, may be deductible if you itemize and keep proper records."
 ---
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
 
-Every December, someone at a nonprofit board meeting in Stillwater says it out loud: "I should get some kind of tax break for all these hours." It's a natural thought, and the good news is that the tax code does recognize part of your generosity. The IRS separates the value of your time from the money you actually spend doing the work, and understanding that distinction helps business owners who serve on hospital foundations, bar association committees, or school boards make the most of what's available.
+Imagine a business owner at a nonprofit board meeting in Minnesota or Wisconsin thinking, "I should get some kind of tax break for all these hours." It's a natural thought, and the tax code does recognize part of your generosity. The IRS separates the value of your time from the money you actually spend doing the work. Understanding that distinction helps business owners who serve on hospital foundations, bar association committees, or school boards make the most of what's available.
 
 Here's the short version: your hours aren't deductible, no matter your hourly rate as a dentist, attorney, or architect. But your gas money, parking fees, and the uniform you bought for the food shelf shift are often deductible when you follow the rules and keep the paperwork.
 
 ## Why your time itself isn't deductible
 
-[IRS Publication 526](https://www.irs.gov/publications/p526) is clear on this point: the value of your time or services isn't deductible, even when you can document exactly what that time is worth. For example, an attorney who donates 20 hours drafting bylaws for a local nonprofit can't deduct her hourly rate times 20, and a dentist who provides free cleanings at a community clinic can't deduct what those procedures would have billed. Lost income while volunteering isn't deductible either, so unpaid leave to build houses for a week isn't a charitable deduction.
+[IRS Publication 526](https://www.irs.gov/publications/p526) is clear on this point: the value of your time or services isn't deductible, even when you can document exactly what that time is worth. For example, a hypothetical attorney who donates hours drafting bylaws for a local nonprofit can't deduct her hourly rate for that time, and a hypothetical dentist who provides free cleanings at a community clinic can't deduct what those procedures would normally bill. Lost income while volunteering isn't deductible either, so unpaid leave to build houses for a week isn't a charitable deduction.
 
-Professionals often find the gap between "what my time is worth" and "what I actually spent" surprising. Keeping the two separate makes it much easier to claim what you're entitled to.
+It helps to think in two columns: "what my time is worth" and "what I actually spent." Keeping them separate makes it easier to identify what may be deductible.
 
 ## What you can actually write off
 
@@ -41,9 +41,9 @@ That last one matters for board members who travel to a national conference for 
 
 ## How the mileage rule works
 
-Mileage driven for charitable purposes is deductible at 14 cents per mile. That rate hasn't moved since 1997, and it's set by statute rather than adjusted annually the way the business mileage rate is. The business standard mileage rate is considerably higher, but the charitable rate still adds up quickly if you're logging regular trips to deliver meals, transport clients, or chair committee meetings across the year.
+Miles driven for charitable purposes are deductible at a rate set by statute, which is different from the business standard mileage rate the IRS adjusts periodically. Even so, regular trips to deliver meals, transport clients, or attend committee meetings can add up over a year. Check the current charitable rate in IRS Publication 526 each year.
 
-You have a choice: use the 14-cents-per-mile rate, or track your actual gas and oil costs for those specific trips. You cannot include depreciation, insurance, repairs, or general maintenance in that calculation, the way you might for a business vehicle. If you're weighing how vehicle costs factor into your broader tax picture, our piece on [leasing versus buying a car](/resources/auto-leasing-vs-buying-which-makes-more-sense) covers the business side of that math.
+You have a choice: use the charitable standard mileage rate, or track your actual gas and oil costs for those specific trips. You cannot include depreciation, insurance, repairs, or general maintenance in that calculation, the way you might for a business vehicle.
 
 Whatever method you choose, keep a log: date, destination, purpose, and miles driven. Specific entries are far more useful than a general note like "various nonprofit trips" if records are ever requested.
 
@@ -61,33 +61,27 @@ This quick reference covers the categories that come up most often:
 | Babysitting costs so you can volunteer | No |
 | Required uniform not suitable for everyday use | Yes |
 | Unreimbursed supplies bought specifically for the volunteer work | Yes |
-| Gas and oil, or 14 cents per mile, for volunteer driving | Yes |
+| Gas and oil, or the charitable mileage rate, for volunteer driving | Yes |
 | Travel expenses for a trip with no significant personal vacation element | Yes |
 
 The "yes" column is easy to remember: documented, out-of-pocket costs directly tied to the organization's work. The "no" items involve personal benefit or value that can't be substantiated.
 
 ## Keeping records that will hold up
 
-Two practical points help you plan. First, these deductions apply when you itemize on Schedule A. Because the standard deduction is high for most filers, some volunteers find the standard deduction is the better choice. Tracking your expenses anyway keeps you ready, and it shows you which approach works best each year.
+Two practical points help you plan. First, these deductions generally apply when you itemize on Schedule A. Because the standard deduction works better for many filers, some volunteers choose not to itemize. Tracking your expenses anyway keeps you ready, and it helps you compare both approaches each year. Charitable giving rules have also seen recent legislative changes, so review the current-year guidance on IRS.gov.
 
-Second, if your unreimbursed expenses for a single organization add up to $250 or more, you need a written acknowledgment from that organization describing the services you provided and stating whether you received anything in return. A verbal thank-you at the annual gala won't serve as documentation, so ask the nonprofit's treasurer or finance staff for a letter early, before tax season gets busy.
+Second, once your unreimbursed expenses for a single organization reach the IRS threshold described in Publication 526, you need a written acknowledgment from that organization describing the services you provided and stating whether you received anything in return. A verbal thank-you won't serve as documentation, so ask the nonprofit's treasurer or finance staff for a letter early, before tax season gets busy.
 
 Also confirm the organization qualifies. Not every cause is a registered 501(c)(3), and the [IRS Charities & Nonprofits Resource Hub](https://www.irs.gov/charities-non-profits) makes it easy to verify status before you plan around a deduction.
 
-## Board service is common among our clients, and the rules apply the same way
+## Board service follows the same rules
 
-A lot of the business owners we work with sit on boards: dentists on dental society committees, attorneys on legal aid boards, architects on design review panels for local nonprofits. The tax treatment doesn't change based on your profession or your billing rate. What helps is good documentation, because professionals who track mileage and receipts carefully are the ones best positioned to claim a deduction when one applies.
+Many business owners and professionals serve on boards: dentists on dental society committees, attorneys on legal aid boards, architects on design review panels for local nonprofits. The tax treatment doesn't change based on your profession or billing rate. Good documentation is what positions you to claim a deduction when one applies.
 
-If you're managing this alongside a business, the same habits that keep your company's expense tracking clean, one file per category, one log per vehicle, apply directly here. The volunteer expense rules are straightforward once you separate "time" from "money spent," and consistent recordkeeping is what makes the deduction work.
+If you're managing this alongside a business, the same habits that keep your company's expense tracking organized, one file per category and one log per vehicle, apply directly here. Our firm can help you build a simple system for tracking volunteer expenses alongside your other records.
 
-## Common Questions
+[Reach out to our firm](/contact) to talk through how charitable giving and volunteer expenses fit into your broader tax picture.
 
-**Can I deduct the value of professional services I donate for free?** No. The IRS does not allow a deduction for the value of your time or services, regardless of your normal hourly rate. Only unreimbursed out-of-pocket costs directly connected to the volunteer work are deductible, per IRS Publication 526.
+*This article is for general informational purposes only and is not tax, legal, or accounting advice. Tax rules change and individual circumstances vary, so please consult a qualified professional and review current IRS guidance before making decisions.*
 
-**What mileage rate do I use for volunteer driving?** The charitable mileage rate is 14 cents per mile, a fixed statutory rate that hasn't changed since 1997. Alternatively, you can deduct actual gas and oil costs for the trips, but not depreciation, insurance, or repairs.
 
-**Do I need a receipt for every small volunteer expense?** You should keep records for everything, but a written acknowledgment from the organization becomes mandatory once your unreimbursed expenses for that organization total $250 or more in a year.
-
-**Does it matter if the nonprofit is officially registered?** Yes. Deductions only apply to contributions and expenses connected to a qualified organization. Verify status through the [IRS Charities & Nonprofits Resource Hub](https://www.irs.gov/charities-non-profits) before assuming a deduction applies.
-
-If you volunteer regularly, sit on a nonprofit board, or want to know how charitable giving fits into your broader tax picture as a business owner, [contact us](/contact) and we'd be glad to walk through what applies to your situation.
