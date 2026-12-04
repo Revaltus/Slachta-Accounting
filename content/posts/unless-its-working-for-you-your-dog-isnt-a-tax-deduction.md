@@ -13,6 +13,7 @@ secondary_keywords: ["service animal tax deduction", "guard dog business expense
 canonical_url: https://www.slachtacpa.com/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 schema_markup: "FAQPage"
 answer_block: "A dog's care costs are only tax deductible in narrow cases: as a medical expense for a trained service animal assisting a diagnosed disability (IRS Publication 502), or as a business expense when the dog performs a documented function like guarding property or breeding for profit (IRS Publication 535). A dog kept for companionship or office morale doesn't qualify under either rule."
+faq_block: [{"question":"Can I deduct my dog if it comes to the office every day?","answer":"Not on its own. Presence at the office does not create a deduction. The dog needs a specific, documented business function, such as guarding property, and the costs need to be ordinary and necessary for that function under IRS Publication 535. Our firm can help you evaluate your situation."},{"question":"Is a therapy dog the same as a service animal for tax purposes?","answer":"No. Under IRS Publication 502, the medical expense rules cover animals trained to assist a person with a hearing, visual, or other physical disability. Therapy and emotional support animals generally do not meet that standard unless they are trained for specific tasks tied to a disability."},{"question":"Can a small business deduct a guard dog's food and vet bills?","answer":"Possibly. If a dog is genuinely used to protect business property, such as a warehouse or storage yard, and the business documents that use, related costs may qualify as ordinary and necessary business expenses. Personal pet ownership is treated separately, so records matter."},{"question":"Do I need to depreciate a dog I bought for my business?","answer":"It may be treated as a depreciable business asset rather than a one-time expense when purchased for a specific business role, such as guarding or working. The right treatment depends on the facts, so our firm can review it with you before you file."},{"question":"Can service animal costs be deducted as a medical expense?","answer":"They can be, under IRS Publication 502, for a guide dog or other animal trained to assist a person with a hearing, visual, or other physical disability. This is claimed on the individual return as an itemized medical expense, subject to the IRS threshold."},{"question":"Can I deduct costs for a breeding operation?","answer":"If you breed dogs with a genuine profit motive and run the activity like a business, related costs may be deductible. The IRS hobby-loss rules apply, so income reporting, separate records, and a business-like approach are important."},{"question":"What records support a dog-related deduction?","answer":"Documentation should show the dog's specific function. For guard dogs, that means the property protected and proof of on-site presence. For service animals, it means physician documentation and the trained tasks. Breeding operations need income and expense records kept separately."},{"question":"Where can I get help with business deductions in Minnesota or Wisconsin?","answer":"Our team in Stillwater, Minnesota, works with service-based businesses and established entrepreneurs in Minnesota, Wisconsin, and nationwide. We can help you review which operating costs may qualify before you file."}]
 ---
 
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
@@ -69,3 +70,30 @@ If you run a service-based business, a specialty practice, or an entrepreneurial
 If you're a business owner in Minnesota, Wisconsin, or anywhere nationwide trying to sort out which of your operating costs, animal-related or otherwise, actually qualify as deductions, [schedule a deduction review](/contact) with our team in Stillwater. We've been helping service-based businesses and entrepreneurs with their tax questions since 2005, and we're glad to help you sort out what applies to your situation.
 
 *This article is for general informational purposes only and is not tax, legal, or accounting advice. Tax rules change and every situation is different, so please consult with our firm and refer to current IRS guidance before making decisions.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct my dog if it comes to the office every day?**
+A: Not on its own. Presence at the office does not create a deduction. The dog needs a specific, documented business function, such as guarding property, and the costs need to be ordinary and necessary for that function under IRS Publication 535. Our firm can help you evaluate your situation.
+
+**Q: Is a therapy dog the same as a service animal for tax purposes?**
+A: No. Under IRS Publication 502, the medical expense rules cover animals trained to assist a person with a hearing, visual, or other physical disability. Therapy and emotional support animals generally do not meet that standard unless they are trained for specific tasks tied to a disability.
+
+**Q: Can a small business deduct a guard dog's food and vet bills?**
+A: Possibly. If a dog is genuinely used to protect business property, such as a warehouse or storage yard, and the business documents that use, related costs may qualify as ordinary and necessary business expenses. Personal pet ownership is treated separately, so records matter.
+
+**Q: Do I need to depreciate a dog I bought for my business?**
+A: It may be treated as a depreciable business asset rather than a one-time expense when purchased for a specific business role, such as guarding or working. The right treatment depends on the facts, so our firm can review it with you before you file.
+
+**Q: Can service animal costs be deducted as a medical expense?**
+A: They can be, under IRS Publication 502, for a guide dog or other animal trained to assist a person with a hearing, visual, or other physical disability. This is claimed on the individual return as an itemized medical expense, subject to the IRS threshold.
+
+**Q: Can I deduct costs for a breeding operation?**
+A: If you breed dogs with a genuine profit motive and run the activity like a business, related costs may be deductible. The IRS hobby-loss rules apply, so income reporting, separate records, and a business-like approach are important.
+
+**Q: What records support a dog-related deduction?**
+A: Documentation should show the dog's specific function. For guard dogs, that means the property protected and proof of on-site presence. For service animals, it means physician documentation and the trained tasks. Breeding operations need income and expense records kept separately.
+
+**Q: Where can I get help with business deductions in Minnesota or Wisconsin?**
+A: Our team in Stillwater, Minnesota, works with service-based businesses and established entrepreneurs in Minnesota, Wisconsin, and nationwide. We can help you review which operating costs may qualify before you file.
