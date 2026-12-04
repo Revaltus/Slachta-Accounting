@@ -99,7 +99,7 @@ Before signing anything, consider these four questions, and bring them to our te
 3. Do you want a larger deduction this year, or a steady deduction over several years?
 4. How will the payment fit your monthly cash flow, especially if your revenue is seasonal or project-based?
 
-Our firm can help you work through these questions as part of our [advisory services](/what-we-do/advisory-services), because a vehicle decision rarely stands alone. It can affect cash flow forecasting, current-year tax liability, and sometimes retirement plan contributions. For [dentists](/industries/dentists) and for [entrepreneurs and established small businesses](/industries/entrepreneurs-established-small-businesses), the goal is to match the vehicle's expected use to the approach that fits your current tax picture.
+Our firm can help you work through these questions as part of our [advisory services](/what-we-do/advisory-services), because a vehicle decision rarely stands alone. It can affect cash flow forecasting, current-year tax liability, and sometimes retirement plan contributions. For [dentists](/who-we-serve/dentists/) and for [entrepreneurs and established small businesses](/industries/entrepreneurs-established-small-businesses), the goal is to match the vehicle's expected use to the approach that fits your current tax picture.
 
 The lease-versus-buy decision touches your tax return, your cash flow, and how you will use the vehicle in the years ahead. If you would like to review it against your own business income and driving pattern, [schedule a vehicle decision review with our team](/contact) and we will walk through it together.
 
