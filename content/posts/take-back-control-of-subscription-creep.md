@@ -54,7 +54,7 @@ Once the list is sorted, consider canceling or downgrading what's unused. Check 
 
 We work with dentists, attorneys, architects, and service-based businesses across Minnesota and Wisconsin, and expense management and cash flow are common priorities. Recurring costs usually build gradually: tools added one at a time, each sensible when chosen, and each worth a second look once the original need has changed.
 
-Our outsourced accounting services can include a regular review of expense categories, so a software line that changes noticeably can be spotted and discussed early. That routine matters for [service-based businesses](/industries/service-based-businesses) and growing practices, where a dedicated finance team may not be in place.
+Our outsourced accounting services can include a regular review of expense categories, so a software line that changes noticeably can be spotted and discussed early. That routine matters for service-based businesses and growing practices, where a dedicated finance team may not be in place.
 
 For broader cash flow and budgeting guidance, the U.S. Small Business Administration offers free educational resources at [sba.gov](https://www.sba.gov). If your subscriptions run through payroll or accounting software, such as ADP or Intuit products, it's also worth reviewing those plans and add-ons during your audit.
 
