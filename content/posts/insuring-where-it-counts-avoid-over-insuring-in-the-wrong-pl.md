@@ -13,6 +13,7 @@ secondary_keywords: ["types of insurance for financial protection", "business in
 canonical_url: https://www.slachtacpa.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 schema_markup: "FAQPage"
 answer_block: "The right amount of insurance coverage depends on the gap between your net worth or business cash reserves and the realistic loss a specific risk could cause, not a generic multiple of income. Review that gap for each risk category (life, disability, liability, and property) with a licensed insurance professional and our firm, rather than following a one-size-fits-all rule."
+faq_block: [{"question":"How much insurance coverage do I need?","answer":"There is no universal number. The amount depends on the gap between your net worth or business reserves and the realistic loss a specific risk could cause in each category: life, disability, liability, and property. Our firm can help you organize your financial picture, and a licensed insurance professional can recommend specific coverage."},{"question":"What is the difference between a personal and a business insurance needs analysis?","answer":"A personal analysis looks at net worth, dependents, and income replacement needs. A business analysis looks at operating cash flow, key-person dependency, and realistic claim exposure for your industry. Business owners often review both together, since personal and business finances are closely connected."},{"question":"Is business insurance tax deductible?","answer":"Many ordinary business insurance premiums may be deductible as a business expense. IRS Publication 535 covers the current rules, and how they apply depends on your situation. Our firm can help you review your circumstances, though deductibility alone should not drive how much coverage you carry."},{"question":"How often should I review my coverage?","answer":"A periodic review, such as annually alongside tax planning, helps keep coverage aligned with your finances. It is also worth revisiting after a major change, including a new partner, a shift in revenue, a paid-off loan, or a meaningful change in net worth. Our firm can help you prepare."},{"question":"What types of insurance should business owners consider?","answer":"Common categories include life, disability income, umbrella liability, general and professional liability, business interruption, cyber, and key person coverage. Which ones matter most depends on your industry, ownership structure, and cash flow. A licensed insurance professional can advise on specific policies."},{"question":"How can our firm help with insurance planning?","answer":"We are a CPA firm, not an insurance agency. Our team helps you review your balance sheet, cash flow, and budget, and coordinates with your financial advisor and insurance professional so coverage decisions fit your broader financial plan."}]
 ---
 
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
@@ -69,3 +70,24 @@ This works much like portfolio rebalancing. Risk exposure shifts as your net wor
 Our firm works with dentists and specialty healthcare practices whose personal and business finances are closely connected. Our [dental practice page](/industries/dentists) explains how we coordinate this kind of planning alongside tax and cash flow work.
 
 If it has been a while since your coverage was compared with your current net worth and cash flow, our firm can help you organize the financial picture so your conversation with an insurance professional is productive. [Book an insurance exposure review](/contact) with our team.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much insurance coverage do I need?**
+A: There is no universal number. The amount depends on the gap between your net worth or business reserves and the realistic loss a specific risk could cause in each category: life, disability, liability, and property. Our firm can help you organize your financial picture, and a licensed insurance professional can recommend specific coverage.
+
+**Q: What is the difference between a personal and a business insurance needs analysis?**
+A: A personal analysis looks at net worth, dependents, and income replacement needs. A business analysis looks at operating cash flow, key-person dependency, and realistic claim exposure for your industry. Business owners often review both together, since personal and business finances are closely connected.
+
+**Q: Is business insurance tax deductible?**
+A: Many ordinary business insurance premiums may be deductible as a business expense. IRS Publication 535 covers the current rules, and how they apply depends on your situation. Our firm can help you review your circumstances, though deductibility alone should not drive how much coverage you carry.
+
+**Q: How often should I review my coverage?**
+A: A periodic review, such as annually alongside tax planning, helps keep coverage aligned with your finances. It is also worth revisiting after a major change, including a new partner, a shift in revenue, a paid-off loan, or a meaningful change in net worth. Our firm can help you prepare.
+
+**Q: What types of insurance should business owners consider?**
+A: Common categories include life, disability income, umbrella liability, general and professional liability, business interruption, cyber, and key person coverage. Which ones matter most depends on your industry, ownership structure, and cash flow. A licensed insurance professional can advise on specific policies.
+
+**Q: How can our firm help with insurance planning?**
+A: We are a CPA firm, not an insurance agency. Our team helps you review your balance sheet, cash flow, and budget, and coordinates with your financial advisor and insurance professional so coverage decisions fit your broader financial plan.
