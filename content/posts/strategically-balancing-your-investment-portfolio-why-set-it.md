@@ -63,7 +63,7 @@ The specific thresholds matter less than having one at all. Pairing a drift trig
 
 Rebalancing decisions sit at an intersection that is easy to overlook: your financial advisor manages the investments, our firm looks at the tax picture, and the two work best when they are connected. A trade that looks sensible on its own can look different once it's considered alongside year-end business income, planned distributions, or retirement plan contributions.
 
-Our team can coordinate with your financial advisor, with your permission, on this kind of timing. That coordination is part of our personal financial planning work, alongside retirement plan evaluation, cash flow management, and budgeting for business owners who prefer one coordinated decision over several separate ones. You can learn more about [our additional services](/what-we-do/add-on-services).
+Our team can coordinate with your financial advisor, with your permission, on this kind of timing. That coordination is part of our personal financial planning work, alongside retirement plan evaluation, cash flow management, and budgeting for business owners who prefer one coordinated decision over several separate ones.
 
 If you'd like to look at your investments alongside your tax picture, [schedule a planning conversation with our team](/contact). We'll work with you and your financial advisor so both sides are considered together.
 
