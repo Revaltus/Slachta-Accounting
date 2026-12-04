@@ -54,7 +54,14 @@
     },
     {
       "label": "Who We Are",
-      "url": "/who-we-are"
+      "url": "/who-we-are",
+      "children": [
+        {
+          "label": "Amy Slachta",
+          "url": "/who-we-are/amy-slachta",
+          "sideNavOnly": true
+        }
+      ]
     },
     {
       "label": "Packages",

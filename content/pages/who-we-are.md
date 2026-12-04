@@ -104,6 +104,22 @@ A: Slachta Accounting & Consulting Services LLC was founded in 2005 in Stillwate
 **Q: How do I get started with Slachta Accounting?**
 A: Schedule a consultation through the firm's contact page. The first conversation focuses on understanding the practice or business's current numbers before recommending any services.
 
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
+
+### Amy Slachta, CPA
+photo: amy-slachta_rfa1nu.jpg
+link: /who-we-are/amy-slachta
+Founder
+
+### Kendra Quist
+photo: kendra-quist_t9rwnr.jpg
+Accountant
+
+### Faith Bruce
+photo: Faith-Bruce_yehnbz.jpg
+Client Service Manager
+
 <!-- block: cta-banner | variant: image-bg | image: consultation-handshake-office.jpg | alt: "Advisor and client shaking hands after a consultation meeting" | query: "advisor client handshake meeting" -->
 ## Start a conversation with our team
 
