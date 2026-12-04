@@ -20,8 +20,6 @@ faq_block: [{"question":"How much insurance coverage do I need?","answer":"There
 
 Ask ten people how much insurance they need and you will hear ten different lists: life, disability, umbrella, general liability, cyber, key person. Insurance coverage works best as a thoughtful, risk-based review rather than a shopping list. It starts with two questions: what is your financial position today, and what would a specific unexpected event cost you? Clear answers help you direct your premium dollars to the risks that matter most.
 
-*This article is general information, not insurance, legal, or tax advice. Coverage decisions should be made with a licensed insurance professional, and rules change, so please confirm current requirements before acting.*
-
 Business owners we serve across Minnesota and Wisconsin, including dentists, attorneys, architects, insurance agencies, and specialty healthcare practices, often have thoughtful coverage in place. As a hypothetical, picture a practice owner whose disability coverage was set when the practice looked very different, or an agency owner with strong professional liability coverage who has not yet planned for cash flow if a key producer moves on. Coverage can be solid and still be pointed at yesterday's risks. A periodic review brings it back in line.
 
 ## The real question is what you can absorb, not what you can buy
@@ -70,6 +68,8 @@ This works much like portfolio rebalancing. Risk exposure shifts as your net wor
 Our firm works with dentists and specialty healthcare practices whose personal and business finances are closely connected. Our [dental practice page](/industries/dentists) explains how we coordinate this kind of planning alongside tax and cash flow work.
 
 If it has been a while since your coverage was compared with your current net worth and cash flow, our firm can help you organize the financial picture so your conversation with an insurance professional is productive. [Book an insurance exposure review](/contact) with our team.
+
+*This article is general information, not insurance, legal, or tax advice. Coverage decisions should be made with a licensed insurance professional, and rules change, so please confirm current requirements before acting.*
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
