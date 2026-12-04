@@ -22,8 +22,6 @@ Should your business lease its next vehicle or buy it outright? Dealerships, fri
 
 Leasing and buying solve different problems. The right call depends on how much you drive, whether the vehicle sits on a business balance sheet or a personal one, and whether you prefer a predictable payment or an asset you can keep or sell later.
 
-*This article is general information, not individual tax advice. Federal tax rules and limits are updated from time to time, so confirm current figures with the IRS (irs.gov) and our firm before you decide.*
-
 ## Look beyond the monthly payment
 
 A monthly payment is easy to compare, but a lease and a loan are different financial products with different total costs, tax treatment, and exit options. A lower payment is a real benefit, and it helps to view it alongside the full picture.
@@ -104,6 +102,8 @@ Before signing anything, consider these four questions, and bring them to our te
 Our firm can help you work through these questions as part of our [advisory services](/what-we-do/advisory-services), because a vehicle decision rarely stands alone. It can affect cash flow forecasting, current-year tax liability, and sometimes retirement plan contributions. For [dentists](/industries/dentists) and for [entrepreneurs and established small businesses](/industries/entrepreneurs-established-small-businesses), the goal is to match the vehicle's expected use to the approach that fits your current tax picture.
 
 The lease-versus-buy decision touches your tax return, your cash flow, and how you will use the vehicle in the years ahead. If you would like to review it against your own business income and driving pattern, [schedule a vehicle decision review with our team](/contact) and we will walk through it together.
+
+*This article is general information, not individual tax advice. Federal tax rules and limits are updated from time to time, so confirm current figures with the IRS (irs.gov) and our firm before you decide.*
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
