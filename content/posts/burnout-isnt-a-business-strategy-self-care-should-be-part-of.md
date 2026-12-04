@@ -54,7 +54,7 @@ Imagine a solo attorney with a quarterly financial review already on the calenda
 
 Now picture a dental practice with a standing quarterly review of production, collection rate, and overhead. A change such as an insurance fee-schedule update can be noticed early, which supports both the owner's time and the practice's revenue. Our team can help set up this kind of reporting cadence.
 
-The same approach works for architects managing project overruns, insurance agencies tracking renewal commissions, and service-based businesses with irregular cash flow. Our [entrepreneurs and established small business page](/industries/entrepreneurs-established-small-businesses) explains how we build those recurring checkpoints, which give an owner confidence to step away without losing visibility.
+The same approach works for architects managing project overruns, insurance agencies tracking renewal commissions, and service-based businesses with irregular cash flow. Our team can help build those recurring checkpoints, which give an owner confidence to step away without losing visibility.
 
 ## Building the habit, not just the intention
 
