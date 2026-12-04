@@ -13,6 +13,7 @@ secondary_keywords: ["business owner burnout", "entrepreneur mental health", "wo
 canonical_url: https://www.slachtacpa.com/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of
 schema_markup: "FAQPage"
 answer_block: "Self-care for business owners supports sound financial management, because decision fatigue can lead to postponed fee updates, deferred hiring, and less attention to cash flow. Building rest and recurring financial reviews into the operating plan helps protect the judgment that keeps a business healthy and growing."
+faq_block: [{"question":"Is self-care really a financial issue for business owners?","answer":"It can be. Decision fatigue may lead owners to postpone fee updates, hiring conversations, or financial reviews, and those choices can affect cash flow over time. Treating rest as part of the operating plan is a practical way to support clear decision-making. This article is general information, not individual advice."},{"question":"What are early signs that workload is affecting a business's finances?","answer":"Common signals include skipped monthly financial reviews, aging receivables, delayed hiring decisions, growing subscription and expense lists, and postponed retirement plan or benefits reviews. These are simply prompts to look at where more bandwidth would help. Our firm can help you review your numbers and decide where to start."},{"question":"What is a good first step toward reducing owner burnout?","answer":"Start with a recurring financial review, weekly or monthly, that is scheduled rather than reactive. Seeing cash flow and key performance indicators on a regular cadence can make decisions feel more manageable. Our firm can help you choose which reports matter most for your business."},{"question":"Can outsourcing accounting and payroll help reduce owner workload?","answer":"For many owners, outsourcing removes recurring financial tasks that compete with strategic decisions like pricing, hiring, and planning. Owners still stay in charge of their numbers, but the manual work of producing them is shared. Our firm offers outsourced accounting and payroll support."},{"question":"How can a recurring financial review help a dental practice or law firm?","answer":"A standing review gives owners a regular look at items such as production or billings, collections, and overhead. That visibility can help surface changes, like an insurance fee-schedule update, sooner. Our team can help set up a reporting rhythm suited to your practice."},{"question":"Where can I find official guidance on managing a small business?","answer":"The U.S. Small Business Administration at sba.gov offers resources on planning and managing a business, and the IRS at irs.gov publishes current tax rules and filing information. Because rules change, our firm can help you apply current guidance to your situation."}]
 ---
 
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
@@ -66,3 +67,24 @@ Self-care for a business owner can be as simple as a few small, repeatable habit
 A recurring calendar block can protect your judgment the way a cash reserve protects your business, and starting early makes the habit easier to keep.
 
 If you'd like more breathing room and clearer visibility into your numbers, our firm would love to help. [Schedule a financial review conversation](/contact) and we can map out what works for your practice or business.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is self-care really a financial issue for business owners?**
+A: It can be. Decision fatigue may lead owners to postpone fee updates, hiring conversations, or financial reviews, and those choices can affect cash flow over time. Treating rest as part of the operating plan is a practical way to support clear decision-making. This article is general information, not individual advice.
+
+**Q: What are early signs that workload is affecting a business's finances?**
+A: Common signals include skipped monthly financial reviews, aging receivables, delayed hiring decisions, growing subscription and expense lists, and postponed retirement plan or benefits reviews. These are simply prompts to look at where more bandwidth would help. Our firm can help you review your numbers and decide where to start.
+
+**Q: What is a good first step toward reducing owner burnout?**
+A: Start with a recurring financial review, weekly or monthly, that is scheduled rather than reactive. Seeing cash flow and key performance indicators on a regular cadence can make decisions feel more manageable. Our firm can help you choose which reports matter most for your business.
+
+**Q: Can outsourcing accounting and payroll help reduce owner workload?**
+A: For many owners, outsourcing removes recurring financial tasks that compete with strategic decisions like pricing, hiring, and planning. Owners still stay in charge of their numbers, but the manual work of producing them is shared. Our firm offers outsourced accounting and payroll support.
+
+**Q: How can a recurring financial review help a dental practice or law firm?**
+A: A standing review gives owners a regular look at items such as production or billings, collections, and overhead. That visibility can help surface changes, like an insurance fee-schedule update, sooner. Our team can help set up a reporting rhythm suited to your practice.
+
+**Q: Where can I find official guidance on managing a small business?**
+A: The U.S. Small Business Administration at sba.gov offers resources on planning and managing a business, and the IRS at irs.gov publishes current tax rules and filing information. Because rules change, our firm can help you apply current guidance to your situation.
