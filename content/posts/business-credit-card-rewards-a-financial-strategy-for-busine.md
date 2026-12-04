@@ -13,6 +13,7 @@ secondary_keywords: ["best business credit card for small business taxes", "are 
 canonical_url: https://www.slachtacpa.com/resources/business-credit-card-rewards-a-financial-strategy-for-busine
 schema_markup: "FAQPage"
 answer_block: "Business credit card rewards earned through purchases are generally treated by the IRS as a rebate rather than income, though exceptions exist. The real strategy lies in matching a card's rewards structure to your actual spending and recording rewards properly in your books. Our firm can help."
+faq_block: [{"question":"Are business credit card rewards taxable income?","answer":"Rewards earned through purchases are generally treated by the IRS as a rebate that lowers the cost of what you bought, not as income. Exceptions can apply, such as bonuses that require no purchase or amounts an issuer reports on a Form 1099. Our firm can help you review how your specific program applies."},{"question":"What is the best business credit card for small business taxes?","answer":"There is no single best card, because the right fit depends on how your business spends. A flat-rate cash back card is often the simplest to track, since rewards do not vary by category. That can make bookkeeping easier at tax time. Our firm can help you compare options against your actual spending."},{"question":"How do I choose a business credit card that fits my company?","answer":"Start by reviewing several months of actual spending, organized by category, rather than relying on a forecast. Then match the card's rewards to where your money already goes, such as supplies, software, travel, or vendor payments. Confirm you can pay the statement in full each month, and read the issuer's current terms."},{"question":"Do credit card rewards need to be recorded in my bookkeeping?","answer":"Yes. Statement credits, redeemed points, and cash back deposits should be recorded in your books, even when they are not taxable. Recording them keeps expense totals accurate and makes year-over-year comparisons and KPIs more reliable. Our outsourced accounting team can help build a monthly reconciliation routine."},{"question":"Should I use a business card for personal purchases?","answer":"It is best to keep personal and business spending separate. A dedicated business card makes your records cleaner, simplifies tax preparation, and gives you a clearer picture of what the business actually spends. It also makes it easier to judge whether your card's rewards structure fits your needs."},{"question":"Are points and travel rewards better than cash back?","answer":"It depends on the business. Cash back is simple and works like a discount. Points and travel rewards can offer more value for businesses with regular travel, but they require time to manage redemptions. Many established small businesses use a hybrid approach, with one everyday card and one card for a specific category."},{"question":"What should I do if I carry a balance on my business card?","answer":"If balances roll over regularly, cash flow management should come before chasing rewards, because interest can outweigh what a card earns. The SBA offers helpful guidance on managing business finances. Our firm can also help with budgeting and cash flow planning so your card works for the business."}]
 ---
 
 *By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
@@ -66,3 +67,27 @@ A hybrid approach suits many established small businesses: one flat-rate cash ba
 Businesses tend to get the most from card rewards when monthly bookkeeping is current and a cash flow forecast is in place. If your books need to catch up first, that is a good place to start, and our firm is glad to help you get there.
 
 If you would like help matching your card setup to your spending and recording rewards correctly, [schedule a card and bookkeeping review with our firm](/contact) and we will walk through it together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Are business credit card rewards taxable income?**
+A: Rewards earned through purchases are generally treated by the IRS as a rebate that lowers the cost of what you bought, not as income. Exceptions can apply, such as bonuses that require no purchase or amounts an issuer reports on a Form 1099. Our firm can help you review how your specific program applies.
+
+**Q: What is the best business credit card for small business taxes?**
+A: There is no single best card, because the right fit depends on how your business spends. A flat-rate cash back card is often the simplest to track, since rewards do not vary by category. That can make bookkeeping easier at tax time. Our firm can help you compare options against your actual spending.
+
+**Q: How do I choose a business credit card that fits my company?**
+A: Start by reviewing several months of actual spending, organized by category, rather than relying on a forecast. Then match the card's rewards to where your money already goes, such as supplies, software, travel, or vendor payments. Confirm you can pay the statement in full each month, and read the issuer's current terms.
+
+**Q: Do credit card rewards need to be recorded in my bookkeeping?**
+A: Yes. Statement credits, redeemed points, and cash back deposits should be recorded in your books, even when they are not taxable. Recording them keeps expense totals accurate and makes year-over-year comparisons and KPIs more reliable. Our outsourced accounting team can help build a monthly reconciliation routine.
+
+**Q: Should I use a business card for personal purchases?**
+A: It is best to keep personal and business spending separate. A dedicated business card makes your records cleaner, simplifies tax preparation, and gives you a clearer picture of what the business actually spends. It also makes it easier to judge whether your card's rewards structure fits your needs.
+
+**Q: Are points and travel rewards better than cash back?**
+A: It depends on the business. Cash back is simple and works like a discount. Points and travel rewards can offer more value for businesses with regular travel, but they require time to manage redemptions. Many established small businesses use a hybrid approach, with one everyday card and one card for a specific category.
+
+**Q: What should I do if I carry a balance on my business card?**
+A: If balances roll over regularly, cash flow management should come before chasing rewards, because interest can outweigh what a card earns. The SBA offers helpful guidance on managing business finances. Our firm can also help with budgeting and cash flow planning so your card works for the business.
