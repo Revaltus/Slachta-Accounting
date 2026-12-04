@@ -65,7 +65,7 @@ Gather three documents: your most recent personal financial statement, your busi
 
 This works much like portfolio rebalancing. Risk exposure shifts as your net worth and circumstances change, so a periodic review keeps coverage aligned with your goals. The same thinking behind [why a balanced investment portfolio is not a set-it-and-forget-it decision](/resources/strategically-balancing-your-investment-portfolio-why-set-it) applies to insurance too.
 
-Our firm works with dentists and specialty healthcare practices whose personal and business finances are closely connected. Our [dental practice page](/industries/dentists) explains how we coordinate this kind of planning alongside tax and cash flow work.
+Our firm works with dentists and specialty healthcare practices whose personal and business finances are closely connected. Our [dental practice page](/who-we-serve/dentists/) explains how we coordinate this kind of planning alongside tax and cash flow work.
 
 If it has been a while since your coverage was compared with your current net worth and cash flow, our firm can help you organize the financial picture so your conversation with an insurance professional is productive. [Book an insurance exposure review](/contact) with our team.
 
