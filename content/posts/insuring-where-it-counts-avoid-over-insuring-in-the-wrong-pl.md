@@ -51,8 +51,6 @@ For a service-based business or a specialty healthcare practice, the focus shift
 - **What claim size is realistic for your field?** Professional liability exposure differs for architects, attorneys, and insurance agencies. Your liability carrier or insurance professional can help you understand typical exposures in your industry.
 - **What would happen to cash flow if a partner or key employee were suddenly unavailable?** Many businesses have not yet funded a buy-sell arrangement, which can make an ownership transition harder. Planning ahead gives everyone more options.
 
-If cash flow is a priority for your business, this [overview of why small businesses struggle and how to avoid it](/resources/quick-reads/why-small-businesses-are-going-bankrupt-and-how-to-avoid-it) covers a related topic.
-
 ## Where over-insuring quietly drains cash flow
 
 Over-insurance rarely looks dramatic. It can look like a low deductible where a higher one might fit a business with healthy reserves. It can look like a term policy that continues after the original need has passed. It can look like overlapping coverage, such as a personal umbrella policy and a business policy that address the same exposure because the documents were never compared side by side.
