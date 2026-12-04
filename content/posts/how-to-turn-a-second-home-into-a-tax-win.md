@@ -20,7 +20,7 @@ faq_block: [{"question":"What is the IRS 14-day rule for a second home?","answer
 
 A cabin on a Wisconsin lake or a condo near the Gulf changes more than your weekend plans. It changes how the IRS looks at your tax return, and the difference comes down to one number: how many days a year you rent the place out versus use it yourself. Cross that line and a relaxing getaway can become a rental activity with its own reporting rules, deduction limits, and record-keeping needs. Stay under it and you generally keep the simpler tax treatment of a personal residence, mortgage interest deduction included.
 
-The IRS looks at how you use the property, not what you call it. This overview explains the basics so you can plan with confidence. Rules and thresholds can change, so always confirm current details on [IRS.gov](https://www.irs.gov) before you act.
+The IRS looks at how you use the property, not what you call it. This overview explains the basics so you can plan with confidence. *Rules and thresholds can change, so always confirm current details on [IRS.gov](https://www.irs.gov) before you act.*
 
 ## The 14-day rule that decides your tax treatment
 
@@ -74,7 +74,7 @@ For owners who already handle quarterly estimates and business recordkeeping, a 
 
 If you're weighing a second home purchase, already renting one out, or want to understand which side of the 14-day line your property falls on, our team is here to help. We work with business owners and property owners across Minnesota, Wisconsin, and nationwide.
 
-[Schedule a second home tax review](/contact)
+[Schedule a second home tax review](/contact) with our firm today!
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
