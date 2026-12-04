@@ -61,7 +61,7 @@ Premium dollars that are not needed could instead support retirement contributio
 
 Gather three documents: your most recent personal financial statement, your business balance sheet, and your current insurance declarations pages. For each policy, note the coverage limit, then consider the loss that would be most difficult for you to absorb. Where the limit looks well above that loss, you may have room to adjust. Where it looks below, that may be the first gap to discuss with your insurance professional.
 
-This works much like portfolio rebalancing. Risk exposure shifts as your net worth and circumstances change, so a periodic review keeps coverage aligned with your goals. The same thinking behind [why a balanced investment portfolio is not a set-it-and-forget-it decision](/resources/strategically-balancing-your-investment-portfolio-why-set-it) applies to insurance too.
+This works much like portfolio rebalancing. Risk exposure shifts as your net worth and circumstances change, so a periodic review keeps coverage aligned with your goals.
 
 Our firm works with dentists and specialty healthcare practices whose personal and business finances are closely connected. Our [dental practice page](/who-we-serve/dentists/) explains how we coordinate this kind of planning alongside tax and cash flow work.
 
