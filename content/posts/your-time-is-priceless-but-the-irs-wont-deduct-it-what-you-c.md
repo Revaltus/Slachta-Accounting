@@ -3,8 +3,8 @@ title: "Your Time Is Priceless, But the IRS Won't Deduct It: What You Can Write 
 slug: your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 date: 2026-08-26
 excerpt: "Volunteers can't deduct their hours, but out-of-pocket costs like mileage, supplies, and required uniforms often are, if you know the IRS rules and keep the right records."
-image: volunteer-loading-donation-boxes.jpg
-image_alt: "Volunteer loading donation boxes into the trunk of a car after a nonprofit event"
+image: volunteering.jpg
+image_alt: "Volunteers loading donation boxes together as a team."
 tags: ["tax deductions", "charitable giving", "individual tax"]
 meta_title: "Tax Deductions for Volunteering: What Actually Qualifies | Slachta Accounting"
 meta_description: "Learn which volunteer expenses may be tax deductible under IRS Publication 526, including charitable mileage, uniforms, supplies, and travel, plus what never counts."
