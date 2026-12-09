@@ -3,7 +3,7 @@ title: "Long-Term Care: How You Can Financially Prepare for the Expense"
 slug: long-term-care-how-you-can-financially-prepare-for-the-expen
 date: 2026-08-25
 excerpt: "Long-term care can be one of the largest expenses of retirement. Learn how insurance, VA benefits, and self-funding compare so you can plan years in advance with support from our firm."
-image: senior-couple-reviewing-financial-documents.jpg
+image: long-term-care.jpg
 image_alt: "Senior couple reviewing financial and insurance documents at their kitchen table"
 tags: ["long-term care", "retirement planning", "tax planning", "elder care"]
 meta_title: "Long-Term Care Planning Costs: Funding Options Guide | Slachta Accounting"
