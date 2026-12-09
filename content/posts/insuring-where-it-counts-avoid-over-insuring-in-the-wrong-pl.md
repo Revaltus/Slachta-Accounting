@@ -3,7 +3,7 @@ title: "Insuring Where It Counts: How Much Insurance Coverage Do You Actually Ne
 slug: insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 date: 2026-08-25
 excerpt: "Insurance coverage isn't a checklist of policies to buy. Our firm explains how to think about coverage in relation to your net worth and cash flow exposure, rather than a generic rule of thumb."
-image: financial-documents-calculator-desk-review.jpg
+image: insuring-where-it-counts.jpg
 image_alt: "Business owner reviewing financial statements and insurance documents at a desk"
 tags: ["insurance planning", "risk management", "financial planning", "small business"]
 meta_title: "How Much Insurance Coverage Do You Need? Our Firm's Guide"
