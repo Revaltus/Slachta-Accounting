@@ -3,8 +3,8 @@ title: "Do the Math Behind Renting vs. Buying a Home"
 slug: do-the-math-behind-renting-vs-buying-a-home
 date: 2026-08-25
 excerpt: "Buying versus renting is more than a lifestyle choice or a market-timing bet. Here is a clear framework for comparing the true costs of each path before you sign anything."
-image: couple-reviewing-finances-at-kitchen-table.jpg
-image_alt: "A couple sitting at a kitchen table reviewing financial documents and a calculator while deciding between renting and buying a home"
+image: rent-vs-buy-home.jpg
+image_alt: "A couple hug in the living room of their new home with moving boxes all around them."
 tags: ["personal finance", "homeownership", "financial planning", "tax planning"]
 meta_title: "Buy vs Rent a Home: Run the Financial Math First | Slachta CPA"
 meta_description: "Buy vs rent home financially: compare ownership costs, opportunity cost, and the mortgage interest deduction with a framework from Slachta Accounting & Consulting in Stillwater, MN."
