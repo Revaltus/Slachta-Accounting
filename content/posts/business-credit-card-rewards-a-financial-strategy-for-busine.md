@@ -3,7 +3,7 @@ title: "Business Credit Card Rewards: A Financial Strategy for Business Owners"
 slug: business-credit-card-rewards-a-financial-strategy-for-busine
 date: 2026-08-25
 excerpt: "Credit card rewards aren't just a perk. Learn how business owners can match card structure to spending, avoid tax and bookkeeping pitfalls, and turn rewards into a real cash-flow strategy."
-image: business-owner-reviewing-credit-card-statement.jpg
+image: business-credit-card-rewards.jpg
 image_alt: "Small business owner reviewing a credit card statement and receipts at a desk"
 tags: ["tax planning", "cash flow", "small business finance"]
 meta_title: "Business Credit Card Rewards Strategy for Owners"
