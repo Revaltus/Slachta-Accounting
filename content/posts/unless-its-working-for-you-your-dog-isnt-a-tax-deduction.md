@@ -3,8 +3,8 @@ title: "Unless it's working for you, your dog isn't a tax deduction"
 slug: unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 date: 2026-08-25
 excerpt: "Most dogs are personal expenses in the eyes of the IRS, but service animals, guard dogs, and breeding operations can qualify under narrow, well-documented rules."
-image: guard-dog-warehouse-business.jpg
-image_alt: "A dog sitting near business inventory in a warehouse, representing legitimate guard dog business deductions"
+image: working-dog.jpg
+image_alt: "A dog walks next to and looks up at its owner as they walk in a field."
 tags: ["Business Tax", "Deductions", "Small Business"]
 meta_title: "Dog Care Tax Deduction: What the IRS Actually Allows"
 meta_description: "Can you deduct dog care on your taxes? See the narrow IRS rules for service animals, guard dogs, and breeding businesses, and where the myths fall apart."
