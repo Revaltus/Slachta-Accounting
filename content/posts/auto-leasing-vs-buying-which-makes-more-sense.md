@@ -3,8 +3,8 @@ title: "Auto Leasing vs. Buying: Which Makes More Sense?"
 slug: auto-leasing-vs-buying-which-makes-more-sense
 date: 2026-08-24
 excerpt: "A CPA framework for deciding whether to lease or buy your next vehicle, based on cash flow, Section 179 deductions, and how you actually drive."
-image: business-owner-reviewing-car-keys-paperwork.jpg
-image_alt: "Business owner reviewing vehicle paperwork and calculator at a desk while weighing lease versus buy options"
+image: auto-lease-vs-buy.jpg
+image_alt: "Car saleswoman shows potential buyer a new car."
 tags: ["tax planning", "business vehicles", "cash flow"]
 meta_title: "Lease vs Buy a Car: A Business Owner's Guide | Slachta CPA"
 meta_description: "Lease vs buy a car? Learn how cash flow, Section 179 vehicle deductions, and driving habits shape the decision for business owners."
