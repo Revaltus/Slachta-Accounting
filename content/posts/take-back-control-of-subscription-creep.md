@@ -3,8 +3,8 @@ title: "Take Back Control of Subscription Creep"
 slug: take-back-control-of-subscription-creep
 date: 2026-08-25
 excerpt: "Subscription creep quietly drains business and personal budgets a few dollars at a time. Here's how to audit recurring charges and build the review into a lasting habit."
-image: person-reviewing-bank-statement-subscriptions.jpg
-image_alt: "Business owner reviewing a bank statement on a laptop to identify recurring subscription charges"
+image: subscription-creep.jpg
+image_alt: "Business owner on a laptop reviewing recurring subscription charges"
 tags: ["budgeting", "cash flow", "expense management", "small business"]
 meta_title: "Subscription Creep: How to Audit Recurring Charges | Slachta Accounting, Stillwater, MN"
 meta_description: "Subscription creep quietly drains cash from budgets and business accounts. Learn how to audit recurring charges and build a quarterly review habit with Slachta Accounting in Stillwater, MN."
