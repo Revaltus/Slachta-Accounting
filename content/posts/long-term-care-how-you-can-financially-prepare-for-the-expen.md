@@ -2,70 +2,95 @@
 title: "Long-Term Care: How You Can Financially Prepare for the Expense"
 slug: long-term-care-how-you-can-financially-prepare-for-the-expen
 date: 2026-08-25
-excerpt: "Long-term care can cost $90,000 to $600,000 or more depending on how long it's needed. A CPA compares insurance, VA benefits, and self-funding so you can plan the cost years in advance instead of reacting to it."
-image: senior-couple-reviewing-financial-documents.jpg
+excerpt: "Long-term care can be one of the largest expenses of retirement. Learn how insurance, VA benefits, and self-funding compare so you can plan years in advance with support from our firm."
+image: long-term-care.jpg
 image_alt: "Senior couple reviewing financial and insurance documents at their kitchen table"
 tags: ["long-term care", "retirement planning", "tax planning", "elder care"]
-meta_title: "Long-Term Care Planning Costs: A CPA's Funding Guide | Slachta Accounting"
-meta_description: "Long-term care planning costs can reach $600,000. Compare long-term care insurance vs self-funding and VA Aid and Attendance benefits with a Minnesota and Wisconsin CPA at Slachta Accounting."
+meta_title: "Long-Term Care Planning Costs: Funding Options Guide | Slachta Accounting"
+meta_description: "Understand long-term care planning costs and compare long-term care insurance, self-funding, and VA Aid and Attendance with Slachta Accounting in Stillwater, Minnesota."
 target_keyword: "long-term care planning costs"
 secondary_keywords: ["long-term care insurance vs self-funding", "veterans aid and attendance benefit", "paying for nursing home care", "long-term care financial planning"]
 canonical_url: https://www.slachtacpa.com/resources/long-term-care-how-you-can-financially-prepare-for-the-expen
 schema_markup: "FAQPage"
-answer_block: "Long-term care planning costs are best managed through a blend of long-term care insurance, VA Aid and Attendance benefits for eligible veterans, and self-funding from earmarked savings, decided years before care is needed. A private nursing home room in Minnesota and Wisconsin commonly runs $90,000 to $120,000 a year, so most families need more than one funding source to cover a multi-year stay."
+answer_block: "Long-term care planning costs are often managed through a blend of long-term care insurance, VA Aid and Attendance benefits for eligible veterans, and self-funding from earmarked savings, decided years before care is needed. Because care can last for several years and Medicare covers very little of it, many families plan for more than one funding source."
+faq_block: [{"question":"What are typical long-term care planning costs?","answer":"Costs depend on where you live, the type of care, and how long care is needed. Nursing homes generally cost the most, assisted living often less, and in-home care varies with the hours required. Because duration is unpredictable, many families plan for a multi-year need and confirm current local pricing with providers."},{"question":"Does Medicare pay for nursing home care?","answer":"Medicare generally covers only limited, short-term skilled care after a qualifying hospital stay. It does not typically cover the ongoing custodial care that makes up most long-term care needs. That gap is why many families line up insurance, VA benefits, or dedicated savings separately. Confirm current coverage rules with Medicare directly."},{"question":"What is the difference between long-term care insurance and self-funding?","answer":"Insurance exchanges a smaller, known premium for protection against a large, uncertain cost. Self-funding means earmarking your own assets to pay for care if it is needed. Many families blend the two. Our firm can help you model how each approach affects your retirement and tax picture."},{"question":"Can veterans get help paying for assisted living?","answer":"Eligible wartime veterans and surviving spouses may qualify for the VA's Aid and Attendance benefit, a monthly payment added to a VA pension for those who need help with daily activities. Eligibility depends on service, income, and net worth requirements, so review the VA's current guidance before applying."},{"question":"Are long-term care insurance premiums tax deductible?","answer":"Premiums for a tax-qualified policy may count as a deductible medical expense if you itemize, subject to an income-based threshold and age-based limits that the IRS adjusts annually. IRS Publication 502 explains the current rules. Our firm can help you understand how they apply to your situation."},{"question":"Can a business deduct long-term care premiums for an owner?","answer":"It depends on how the business is structured. Treatment can differ between C-corporations and pass-through entities, and between owners and employees. Because the rules are technical and change over time, our firm can review your entity structure and discuss how premiums may be treated."},{"question":"When should I start planning for long-term care?","answer":"Earlier is generally better. Health often affects insurance eligibility and pricing, and early planning gives you time to compare options and coordinate with your financial advisor. Many people begin the conversation well before retirement, alongside their broader retirement and business succession planning."},{"question":"How can Slachta Accounting help with long-term care planning?","answer":"Our team, based in Stillwater, Minnesota and serving clients in Minnesota, Wisconsin, and nationwide, helps coordinate the tax and cash flow side of your plan. We work alongside your financial advisor, who typically handles insurance and investments, so your funding approach fits your overall goals."}]
 ---
-A long-term care event doesn't send a warning text three years ahead of time. It shows up as a fall, a diagnosis, or a spouse who can no longer manage alone, and suddenly a family is choosing a memory care facility on a Tuesday afternoon with no plan for how to pay for it. We work with business owners, dentists, and attorneys across Minnesota and Wisconsin who have built substantial retirement accounts and real estate equity, and most of them have never run the numbers on what a two-year stay in assisted living would do to that plan. This isn't a topic to solve in a crisis. It's a funding decision, and like any funding decision, it works better when it's made years in advance with real numbers instead of guesses.
+
+*By Slachta Accounting & Consulting Services LLC, a CPA firm serving clients in Minnesota, Wisconsin and nationwide*
+
+Long-term care is one of the most manageable large expenses in retirement, as long as you plan for it early. Many business owners, dentists, and attorneys in Minnesota and Wisconsin have built meaningful retirement accounts and real estate equity. Thinking through how an extended stay in assisted living or a nursing home would affect that plan is a smart step. Treat it as a funding decision made years ahead, and it becomes a choice you control.
 
 ## What long-term care actually costs
 
-In Minnesota and Wisconsin, a private room in a nursing home commonly runs $90,000 to $120,000 a year, depending on the facility and location. Assisted living tends to fall in the $50,000 to $65,000 range annually, and a home health aide working 40 hours a week can add up to $50,000 or more a year once you account for overtime and holiday rates. None of these numbers include the cost of home modifications, medical equipment, or the informal caregiving that adult children often absorb by cutting back their own work hours.
+Costs vary widely by location, type of care, and how long care is needed. A private nursing home room is typically the most expensive setting, assisted living is often less, and in-home care depends on the number of hours required. Home modifications, medical equipment, and the informal caregiving that family members often provide add to the total.
 
-The average nursing home stay is a little over two years, but a meaningful share of people need care for five years or longer, particularly with dementia-related conditions. Run the low end and the high end side by side and the swing is enormous: $180,000 versus $600,000 or more for the same category of care, depending entirely on how long someone needs it. That range is exactly why long-term care planning has to be treated as risk management, not budgeting.
+Some stays are relatively short, while others last for years, particularly with dementia-related conditions. That uncertainty is why long-term care planning is closer to risk management than to everyday budgeting. Current local pricing is best confirmed with providers in your area.
 
 ## Three ways to fund the risk
 
-Most families end up paying for long-term care through some combination of three sources: long-term care insurance, government benefits (primarily Medicaid and, for veterans, VA Aid and Attendance), and personal savings. Medicare covers very little of this. It pays for short-term skilled nursing after a hospital stay, generally capped around 100 days, and stops well short of the custodial care that makes up most long-term care needs. That gap is where planning either pays off or doesn't.
+Most families combine three sources: long-term care insurance, government benefits (such as Medicaid and, for eligible veterans, VA Aid and Attendance), and personal savings. Medicare covers very little. It is generally limited to short-term skilled care after a qualifying hospital stay, not the custodial care behind most long-term needs.
 
 | Funding source | What it covers | Who it fits |
 |---|---|---|
-| Long-term care insurance | Daily or monthly benefit for home care, assisted living, or nursing home care, usually with a benefit period and elimination period | Clients in their 50s to mid-60s who are still insurable and want to cap their exposure |
-| VA Aid and Attendance | Monthly cash benefit added to a veteran's pension for those who need help with daily activities | Wartime veterans and surviving spouses who meet service and income/asset tests |
-| Self-funding from savings | Retirement accounts, brokerage assets, home equity, or cash reserves earmarked for care | Clients with $2 million or more in liquid net worth who can absorb the cost without insurance |
+| Long-term care insurance | Benefits for home care, assisted living, or nursing home care, usually with a benefit period and elimination period | People who are still insurable and want to limit their exposure |
+| VA Aid and Attendance | Monthly benefit added to a veteran's pension for those who need help with daily activities | Eligible wartime veterans and surviving spouses who meet service, income, and asset requirements |
+| Self-funding from savings | Retirement accounts, brokerage assets, home equity, or cash reserves earmarked for care | People with substantial liquid assets who can absorb a care event without insurance |
 
 ## Long-term care insurance vs self-funding
 
-Long-term care insurance makes the most sense for people who have significant assets to protect but not so much that a five-year, $600,000 care event is a rounding error. A typical policy purchased in your late 50s might run $2,500 to $4,000 a year in premium for a benefit that covers $150,000 to $250,000 of care costs, adjusted for inflation riders. The math works because you're transferring a large, uncertain cost onto an insurer for a smaller, known one, the same logic behind any insurance purchase. We walk through this the same way we help clients size other coverage, which is the subject of our piece on [how much insurance coverage you actually need](/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl-2).
+Long-term care insurance can make sense for people with meaningful assets to protect who would prefer to trade a large, uncertain cost for a smaller, known premium. Premiums, benefit amounts, and inflation protection vary by insurer, age, and health, so it helps to compare several quotes and review policy terms carefully.
 
-Self-funding is the right call for a smaller group of clients, generally those with $2 million-plus in investable assets who can treat a care event as a large but survivable draw on the portfolio. Even then, self-funding works best when it's a deliberate decision, with a specific pool of assets earmarked and the withdrawal strategy coordinated with a financial advisor rather than pulled ad hoc from whatever account is easiest to liquidate. This is one of the areas where we sit down with a client's financial advisor directly, because the sequencing of withdrawals, the tax bracket impact, and the timing around required minimum distributions all interact with a care-cost decision. It also ties back to how the underlying portfolio is built to weather that kind of draw, which is why the discipline around [why a balanced portfolio isn't a set-it-and-forget-it decision](/resources/strategically-balancing-your-investment-portfolio-why-set-it) matters here too.
+Self-funding tends to fit people with substantial assets who can absorb a care event as a large but manageable draw. It works best as a deliberate decision, with assets earmarked and withdrawals coordinated with your financial advisor, since sequencing, tax brackets, and required minimum distributions all interact.
 
-Most families land somewhere in between: a smaller insurance policy that caps the worst-case scenario, backed by a savings cushion for anything the policy doesn't cover. There's no single right answer, but there is a wrong one, which is deciding nothing and hoping Medicaid or a family member fills the gap.
+Many families land in between: a policy that limits the worst case, backed by a savings cushion. There is no single right answer, and our firm can help you model how each approach would affect your overall plan.
 
 ## Veterans benefits many families miss
 
-Wartime veterans and their surviving spouses may qualify for the VA's Aid and Attendance benefit, a monthly payment added on top of a standard VA pension for those who need help with daily activities like bathing, dressing, or managing medication. The benefit is meaningful, often several hundred to over a thousand dollars a month depending on the household, but it comes with service, income, and net worth requirements that trip up a lot of otherwise-eligible families. Full details on eligibility and the application process are on the VA's own [Aid and Attendance and Housebound benefits page](https://www.va.gov/pension/aid-attendance-housebound/).
+Wartime veterans and their surviving spouses may qualify for the VA's Aid and Attendance benefit, a monthly payment added to a VA pension for those who need help with daily activities like bathing, dressing, or managing medication. Eligibility depends on service, income, and net worth requirements. Full details are on the VA's own [Aid and Attendance and Housebound benefits page](https://www.va.gov/pension/aid-attendance-housebound/).
 
-We see this benefit get overlooked constantly, particularly among clients who assume their income is too high to qualify without checking the actual thresholds, or who don't realize unreimbursed medical and care expenses can be deducted when calculating countable income. If there's a veteran or a veteran's surviving spouse anywhere in the family who might need care in the next few years, it's worth confirming eligibility before assuming the benefit doesn't apply.
+Families sometimes overlook this benefit without checking the current requirements, including how unreimbursed medical and care expenses may be treated. If a veteran or surviving spouse in your family may need care, confirm eligibility with the VA early.
 
 ## Tax treatment of long-term care costs
 
-Long-term care insurance premiums and unreimbursed long-term care expenses can qualify as deductible medical expenses, subject to the usual 7.5%-of-AGI floor for itemized medical deductions, and premium deductibility is further capped by age-based limits that adjust annually. Qualified long-term care services themselves, along with premiums for tax-qualified policies, are addressed directly in [IRS Publication 502 on medical and dental expenses](https://www.irs.gov/publications/p502), which is the reference we use when we're building this into a client's tax projection. For business owners, there's also a separate conversation about whether a C-corporation or certain pass-through structures can deduct LTC premiums as a business expense on behalf of an owner-employee, which is worth reviewing with your entity structure in mind rather than assuming one rule fits every client.
+Premiums for a tax-qualified long-term care policy and certain unreimbursed care expenses may count as deductible medical expenses if you itemize, subject to an income-based threshold and age-based premium limits that the IRS adjusts each year. [IRS Publication 502 on medical and dental expenses](https://www.irs.gov/publications/p502) is the official reference, and the current-year limits should always be confirmed there. Business owners should also review how entity structure affects whether premiums can be deducted for an owner-employee, since the answer differs by structure.
 
 ## Building long-term care into your broader plan
 
-The clients who handle this well aren't necessarily the wealthiest ones. They're the ones who treat long-term care as a line item in retirement planning the same way they treat a mortgage payoff date or a business succession timeline: something with a number attached, reviewed periodically, and coordinated across the people advising them. For a business owner or dentist in their late 50s, that usually means three conversations happening together instead of separately: what the practice or business is worth and when it might be sold, what the retirement portfolio can realistically absorb, and whether insurance makes sense to buy now while health still allows for affordable underwriting. We coordinate the tax and cash flow side of that conversation and loop in a client's financial advisor for the insurance and investment side, which tends to produce a plan that actually gets funded instead of one that sits in a drawer.
+Long-term care works best as a line item in retirement planning, like a mortgage payoff date or a succession timeline: reviewed periodically and coordinated across your advisors. For a business owner or dentist approaching retirement, that means three conversations together:
 
-## Common Questions
+- What the business is worth and when it might be sold
+- What the retirement portfolio can reasonably absorb
+- Whether to buy insurance while health may allow more favorable underwriting
 
-**How much does long-term care insurance typically cost?**
-Premiums vary by age, health, and benefit design, but a policy purchased in your late 50s with a moderate daily benefit and inflation protection commonly runs $2,500 to $4,000 a year. Buying earlier, while you're healthier, generally locks in a lower premium than waiting until your late 60s.
+Our team coordinates the tax and cash flow side and works alongside your financial advisor on insurance and investments, so the plan actually gets funded.
 
-**Does Medicare pay for nursing home care?**
-Medicare covers only short-term skilled nursing care following a qualifying hospital stay, typically capped around 100 days, and it does not cover the ongoing custodial care that makes up most long-term care needs. That gap is precisely why insurance, VA benefits, or savings need to be lined up separately.
+If you're weighing insurance, VA benefits, and savings against each other, our firm can help you think through how each option fits your retirement accounts and business structure. [Schedule a long-term care planning conversation](/contact) and we'll talk through what funding mix may fit your situation.
 
-**Can veterans get help paying for assisted living?**
-Wartime veterans and surviving spouses who meet service, income, and net worth requirements may qualify for the VA's Aid and Attendance benefit, a monthly payment that can be applied toward home care, assisted living, or nursing home costs. Details on eligibility are on the VA's Aid and Attendance and Housebound benefits page.
+*This article is for general educational purposes only and is not tax, legal, insurance, or investment advice. Tax rules, benefit programs, and limits change, so please confirm current requirements with the IRS, the VA, or other official sources, and consult our firm about your specific circumstances before making decisions.*
 
-**Are long-term care insurance premiums tax deductible?**
-Premiums for a tax-qualified long-term care policy can count as a deductible medical expense, subject to age-based dollar limits and the 7.5%-of-AGI threshold for itemized medical deductions, as outlined in IRS Publication 502.
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
 
-If you're weighing insurance, VA benefits, and savings against each other and want the numbers run against your actual retirement accounts and business structure, [contact us](/contact) and we'll walk through what funding mix fits your situation.
+**Q: What are typical long-term care planning costs?**
+A: Costs depend on where you live, the type of care, and how long care is needed. Nursing homes generally cost the most, assisted living often less, and in-home care varies with the hours required. Because duration is unpredictable, many families plan for a multi-year need and confirm current local pricing with providers.
+
+**Q: Does Medicare pay for nursing home care?**
+A: Medicare generally covers only limited, short-term skilled care after a qualifying hospital stay. It does not typically cover the ongoing custodial care that makes up most long-term care needs. That gap is why many families line up insurance, VA benefits, or dedicated savings separately. Confirm current coverage rules with Medicare directly.
+
+**Q: What is the difference between long-term care insurance and self-funding?**
+A: Insurance exchanges a smaller, known premium for protection against a large, uncertain cost. Self-funding means earmarking your own assets to pay for care if it is needed. Many families blend the two. Our firm can help you model how each approach affects your retirement and tax picture.
+
+**Q: Can veterans get help paying for assisted living?**
+A: Eligible wartime veterans and surviving spouses may qualify for the VA's Aid and Attendance benefit, a monthly payment added to a VA pension for those who need help with daily activities. Eligibility depends on service, income, and net worth requirements, so review the VA's current guidance before applying.
+
+**Q: Are long-term care insurance premiums tax deductible?**
+A: Premiums for a tax-qualified policy may count as a deductible medical expense if you itemize, subject to an income-based threshold and age-based limits that the IRS adjusts annually. IRS Publication 502 explains the current rules. Our firm can help you understand how they apply to your situation.
+
+**Q: Can a business deduct long-term care premiums for an owner?**
+A: It depends on how the business is structured. Treatment can differ between C-corporations and pass-through entities, and between owners and employees. Because the rules are technical and change over time, our firm can review your entity structure and discuss how premiums may be treated.
+
+**Q: When should I start planning for long-term care?**
+A: Earlier is generally better. Health often affects insurance eligibility and pricing, and early planning gives you time to compare options and coordinate with your financial advisor. Many people begin the conversation well before retirement, alongside their broader retirement and business succession planning.
+
+**Q: How can Slachta Accounting help with long-term care planning?**
+A: Our team, based in Stillwater, Minnesota and serving clients in Minnesota, Wisconsin, and nationwide, helps coordinate the tax and cash flow side of your plan. We work alongside your financial advisor, who typically handles insurance and investments, so your funding approach fits your overall goals.
