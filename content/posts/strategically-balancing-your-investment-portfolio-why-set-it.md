@@ -3,8 +3,8 @@ title: Why a Balanced Investment Portfolio Isn't a Set-It-and-Forget-It Decision
 slug: strategically-balancing-your-investment-portfolio-why-set-it
 date: 2026-08-24
 excerpt: "Portfolios drift out of balance quietly, and the tax cost of fixing them depends on timing. Here's how rebalancing, risk tolerance, and tax planning fit together for business owners."
-image: financial-advisor-reviewing-portfolio-with-client.jpg
-image_alt: "Financial advisor and client reviewing investment portfolio documents at a desk"
+image: investment-portfolio.jpg
+image_alt: "Woman reviewing her investment portfolio on her laptop."
 tags: ["financial planning", "tax planning", "advisory services"]
 meta_title: "Balanced Investment Portfolio: Why Rebalancing Matters"
 meta_description: "Learn why a balanced investment portfolio needs ongoing review, how taxes affect rebalancing timing, and how our firm can coordinate with your financial advisor."
