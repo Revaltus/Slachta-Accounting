@@ -3,8 +3,8 @@ title: "How to Turn a Second Home Into a Tax Win"
 slug: how-to-turn-a-second-home-into-a-tax-win
 date: 2026-08-25
 excerpt: "How you use a second home, not what you call it, determines whether the IRS treats it as a tax-friendly getaway or a rental business. Here's where the 14-day line falls."
-image: lake-cabin-dock-summer.jpg
-image_alt: "A lakeside cabin with a dock, representing a second home that could generate rental income and tax considerations"
+image: second-home.jpg
+image_alt: "A large, waterside house, representing a second home that could generate rental income and tax considerations."
 tags: ["tax planning", "real estate tax", "second home", "rental income"]
 meta_title: "Second Home Tax Rules: The 14-Day Line That Matters | Slachta Accounting"
 meta_description: "Learn the IRS second home tax rules, including the 14-day rental threshold, deduction limits, and how a vacation property differs from an investment property."
