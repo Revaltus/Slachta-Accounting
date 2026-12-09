@@ -3,8 +3,8 @@ title: "Why Tax-Advantaged Planning Is the Real Defense Against Medical Debt"
 slug: why-tax-advantaged-planning-is-the-real-defense-against-medi
 date: 2026-08-26
 excerpt: "An emergency fund covers the cash side of a medical event. Learn how HSAs, FSAs, and the itemized medical expense deduction can help reduce what unexpected care costs."
-image: hsa-medical-expense-planning.jpg
-image_alt: "Person reviewing medical bills and paperwork at a kitchen table while calculating expenses"
+image: medical-debt.jpg
+image_alt: "Couple reviews medical bills and paperwork at a kitchen table."
 tags: ["tax planning", "HSA", "personal finance", "medical expenses"]
 meta_title: "How to Plan for Unexpected Medical Expenses | Slachta Accounting"
 meta_description: "Learn how to plan for unexpected medical expenses with HSA tax benefits, FSAs, the medical expense deduction, and cash reserves to help avoid medical debt."
