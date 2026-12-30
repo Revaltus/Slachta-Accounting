@@ -28,7 +28,7 @@ Most subscriptions bill automatically, which is exactly why they're easy to over
 
 Business owners face a version of the same pattern. Annual plans can auto-renew, seat licenses may keep billing after a team member moves on, and a tool bought for one project can outlast the project. None of it looks like a problem on a bank statement. It just shows up as a slightly higher monthly total.
 
-Recurring costs also connect to your tax and payroll records. The IRS publishes guidance on business expenses at [irs.gov](https://www.irs.gov), and rules change over time, so it's wise to confirm current treatment of any particular cost with our firm before making decisions.
+Recurring costs also connect to your [tax and payroll records](/resources/the-december-business-admin-audit-back-office-checks-to-fini). The IRS publishes guidance on business expenses at [irs.gov](https://www.irs.gov), and rules change over time, so it's wise to confirm current treatment of any particular cost with our firm before making decisions.
 
 ## What a subscription audit actually looks like
 
