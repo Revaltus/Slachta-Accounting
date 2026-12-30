@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-2bd2c2",
+      "name": "Dentists",
+      "slug": "dentists"
+    },
+    {
+      "id": "c-ffa059",
+      "name": "Service-based businesses",
+      "slug": "service-based-businesses"
+    },
+    {
+      "id": "c-7d4e17",
+      "name": "Entrepreneurs / established small businesses",
+      "slug": "entrepreneurs-established-small-businesses"
+    },
+    {
+      "id": "c-e0bc0a",
+      "name": "Specialty Healthcare Services",
+      "slug": "specialty-healthcare-services"
+    },
+    {
+      "id": "c-7106ca",
+      "name": "Architects",
+      "slug": "architects"
+    },
+    {
+      "id": "c-f59a2c",
+      "name": "Insights",
+      "slug": "insights"
+    }
+  ]
+}
