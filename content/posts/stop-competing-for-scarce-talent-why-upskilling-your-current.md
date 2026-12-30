@@ -1,21 +1,21 @@
 ---
-title: "Upskilling Employees in a Labor Shortage: Why Training Your Dental Team Beats Bidding for Hires"
+title: "Upskilling Your Team During a Labor Shortage"
 slug: stop-competing-for-scarce-talent-why-upskilling-your-current
 date: 2026-12-30
 content_type: blog
 author: "Amy Slachta"
-excerpt: "An empty hygiene chair can cost a dental practice tens of thousands of dollars. A Stillwater CPA firm shows how training your current team, and the tax rules behind it, can cost far less than recruiting."
+excerpt: "Hiring is competitive right now. Learn how investing in your current team can help, and which tax rules business owners commonly review when planning employee training."
 image: dental-team-training-meeting.jpg
-image_alt: "Dentist and dental team members meeting together in a bright dental office"
-tags: ["Dentists", "Workforce", "Tax Planning", "Cash Flow"]
+image_alt: "Business owner and team members meeting together in an office"
+tags: ["Business Owners", "Workforce", "Tax Planning", "Cash Flow"]
 categories: [c-2bd2c2, c-f59a2c]
-meta_title: "Upskilling Employees During a Labor Shortage | Dentists"
-meta_description: "Upskilling employees in a labor shortage can cost less than hiring. A Stillwater CPA firm breaks down turnover costs, Section 127, and training deductions."
+meta_title: "Upskilling Employees During a Labor Shortage"
+meta_description: "Upskilling employees in a labor shortage can be a practical alternative to hiring. Slachta CPA explains training deductions, Section 127, and budgeting."
 target_keyword: "upskilling employees labor shortage"
-secondary_keywords: ["employee training tax deductions", "workforce development tax credits", "reskilling vs hiring cost", "small business labor shortage strategies", "upskilling employees labor shortage for Dentists"]
+secondary_keywords: ["employee training tax deductions", "workforce development tax credits", "reskilling vs hiring cost", "small business labor shortage strategies", "Section 127 educational assistance"]
 canonical_url: https://www.slachtacpa.com/resources/stop-competing-for-scarce-talent-why-upskilling-your-current
 schema_markup: "FAQPage"
-answer_block: "Upskilling employees during a labor shortage is often cheaper than recruiting, especially for dental practices where a vacant hygiene chair can cost $40,000 or more in lost production. Job-related training is generally deductible, and Section 127 lets employers provide up to $5,250 per employee per year in tax-free educational assistance under a written plan."
+answer_block: "Upskilling employees during a labor shortage can be a practical alternative to recruiting, because it builds on people who already know your business. Job-related training is generally deductible, and Section 127 allows employers to provide educational assistance, currently up to $5,250 per employee per year, tax-free to the employee under a written plan."
 ---
 A dental practice in Stillwater posts a hygienist opening in March and still has an empty chair in June. The pay was competitive, the schedule was fair, and the three candidates who interviewed took other offers. Meanwhile production walks out the door every day that chair sits empty. Most owners treat this as an HR problem. It is a cash flow problem, and it has a financial answer that gets less attention than it deserves: build the skills you need from the people already on your payroll.
 
