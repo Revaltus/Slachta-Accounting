@@ -25,6 +25,11 @@
       "id": "c-7106ca",
       "name": "Architects",
       "slug": "architects"
+    },
+    {
+      "id": "c-f59a2c",
+      "name": "Insights",
+      "slug": "insights"
     }
   ]
 }
