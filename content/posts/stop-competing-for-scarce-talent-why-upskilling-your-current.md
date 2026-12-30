@@ -17,40 +17,35 @@ canonical_url: https://www.slachtacpa.com/resources/stop-competing-for-scarce-ta
 schema_markup: "FAQPage"
 answer_block: "Upskilling employees during a labor shortage can be a practical alternative to recruiting, because it builds on people who already know your business. Job-related training is generally deductible, and Section 127 allows employers to provide educational assistance, currently up to $5,250 per employee per year, tax-free to the employee under a written plan."
 ---
-A dental practice in Stillwater posts a hygienist opening in March and still has an empty chair in June. The pay was competitive, the schedule was fair, and the three candidates who interviewed took other offers. Meanwhile production walks out the door every day that chair sits empty. Most owners treat this as an HR problem. It is a cash flow problem, and it has a financial answer that gets less attention than it deserves: build the skills you need from the people already on your payroll.
+Imagine a business that posts a key opening and still has it unfilled months later. The pay is competitive, the schedule is fair, and strong candidates keep accepting other offers. Many owners treat this as a human resources challenge. It is also a cash flow and planning question, and one option often deserves more attention: building the skills you need in the people already on your team.
 
-This post walks through the real cost of vacancies and turnover, where training pays off inside a dental office, and how the tax code helps. The numbers below are illustrative, so swap in your own.
+This post covers the costs that come with open roles, where training can help, and the tax rules owners commonly review when they plan for it. It is general information, so please talk with your tax advisor about your own situation.
 
-## What an empty chair costs a dental practice
+## What an open role can cost your business
 
-The cost of a vacancy rarely shows up as a single line on your profit and loss statement. It hides in lost production, overtime, agency fees, and the months it takes a new hire to reach full speed. Here is a simple model for two common openings.
+The cost of a vacancy rarely shows up as one line on your profit and loss statement. It is spread across several areas:
 
-| Cost category | Hygienist vacancy (about 10 weeks) | Dental assistant turnover |
-|---|---|---|
-| Lost production | $40,000 (40 days at $1,000) | $0 to $2,000 |
-| Recruiter or job board fees | $3,000 | $1,500 |
-| Sign-on bonus | $5,000 | $1,500 |
-| Overtime or temp coverage | $1,500 | $2,500 |
-| Ramp-up at reduced productivity | $3,000 | $3,500 |
-| **Estimated total** | **$52,500** | **$9,000 to $11,000** |
+- Lost or delayed revenue while work goes undone
+- Overtime or temporary coverage for the rest of the team
+- Recruiter or job board fees
+- Sign-on incentives to compete for candidates
+- Time for a new hire to learn your systems and reach full speed
 
-Lost production is not the same as lost profit, because you would have spent some money on supplies and lab fees to earn it. Even if only 60 percent of that $40,000 would have dropped to the bottom line, you are still down about $24,000 on the production side alone, before a single recruiting dollar is spent.
+Lost revenue is not the same as lost profit, since some costs would have gone along with it, so it helps to model your own numbers.
 
-Now compare that to a different move. Say a chairside assistant who has been with you for three years completes an expanded-functions course for $3,000. You pay her for 60 hours of class and practice time at $24 an hour, which is $1,440, and you give her a $3 per hour raise, which adds $6,240 a year. Your first-year cost is about $10,700. Upskilling is not free, and the raise is a permanent cost. But you have kept an experienced person who already knows your patients, your systems, and your doctors, and you have added capacity without entering a bidding war.
+Now consider a different path. A long-tenured team member who completes a course and takes on new responsibilities brings knowledge of your customers, your systems, and your culture. Upskilling is not free, and a raise is an ongoing cost. But it can add capacity without entering a bidding war.
 
-## Where upskilling pays for itself in a dental office
+## Where upskilling can make a difference
 
-Not every role calls for a certificate. The best returns usually come from a short list of moves that close a specific gap in the schedule or the revenue cycle.
+Not every role calls for a formal certificate. Many owners start with a short list of moves that close a specific gap:
 
-![Dental assistant being trained chairside by a dentist during a patient procedure](/content-assets/dental-assistant-chairside-training.jpg)
+- **Expanded duties.** Team members can take on more responsibility in their current role. Check any licensing or regulatory requirements for your field first.
+- **Billing and collections.** Someone who understands invoicing, payment follow-up, and aging reports can help your cash flow.
+- **Customer-facing growth.** Training in client communication or sales can strengthen relationships without adding headcount.
+- **Management.** Promoting from within can be faster than an outside search, and the person already knows your business.
+- **Cross-training.** Sharing skills across functions keeps one resignation or absence from stalling the work.
 
-- **Assistant to expanded duties.** Dental assistants can take on more chairside responsibility where state rules allow it. Check the current requirements with the Minnesota Board of Dentistry or your Wisconsin counterpart before you build a plan around it.
-- **Front desk to insurance and billing coordinator.** A person who understands claims, write-offs, and aging reports can lower your accounts receivable and shorten the time to payment. For a practice collecting $1.2 million a year, trimming even 2 percent of write-offs is $24,000.
-- **Assistant or front desk to treatment coordinator.** Case acceptance is a skill. Training someone to present treatment plans and financing options can raise accepted treatment without adding a chair.
-- **Experienced team member to office manager.** Promoting from within is often faster than finding an outside manager, and the person already knows where the bodies are buried.
-- **Cross-training across sterilization, scheduling, and recall.** Nothing fancy, but it keeps one resignation or one sick day from stalling the day.
-
-The pattern is the same each time. Pick the gap that costs you the most, find the person closest to filling it, and fund the training before you post the job.
+A practical approach is to identify the gap that matters most, find the person closest to filling it, and plan the training before you post the job.
 
 ## How the tax code makes training cheaper
 
