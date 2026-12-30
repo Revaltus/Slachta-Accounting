@@ -16,7 +16,7 @@ llm_citation_note: ""
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Kendra Quist, Client Relationship Accountant
+## Kendra Quist - Client Relationship Accountant
 
 Kendra's areas of expertise include tax preparation, accounting review, payroll, and client onboarding. She enjoys getting to know the people behind each business, taking the burden of accounting off her clients' backs, and helping them understand their numbers. A rule follower since childhood, she finds accounting a natural fit. Kendra also knows the answers are not always black and white, and she loves digging in to solve the problem. She enjoys her work so much that it doesn't even feel like a job.
 
