@@ -16,6 +16,7 @@ secondary_keywords: ["employee training tax deductions", "workforce development 
 canonical_url: https://www.slachtacpa.com/resources/stop-competing-for-scarce-talent-why-upskilling-your-current
 schema_markup: "FAQPage"
 answer_block: "Upskilling employees during a labor shortage can be a practical alternative to recruiting, because it builds on people who already know your business. Job-related training is generally deductible, and Section 127 allows employers to provide educational assistance, currently up to $5,250 per employee per year, tax-free to the employee under a written plan."
+faq_block: [{"question":"Is employee training tax deductible for a business?","answer":"Often, yes. Training that maintains or improves skills an employee already uses in their current role is generally deductible as an ordinary and necessary business expense. Training that qualifies someone for a new trade or business is treated differently. Keep the course description, the invoice, and a note tying it to the person's job."},{"question":"How does Section 127 educational assistance work?","answer":"Section 127 allows an employer to provide educational assistance to employees tax-free under a written, nondiscriminatory plan. The current annual limit is $5,250 per employee. Owners with more than 5 percent of the business are limited to 5 percent of total benefits. Confirm current rules on IRS.gov or with your tax advisor."},{"question":"What is a working condition fringe benefit?","answer":"A working condition fringe benefit is property or a service an employer provides that the employee could have deducted had they paid for it personally. Job-related training can sometimes qualify. It is not limited by the Section 127 dollar amount, but documentation matters, so review each course with your tax advisor."},{"question":"Is there a federal tax credit for training current employees?","answer":"There is no broad federal tax credit specifically for training your existing staff. The Work Opportunity Tax Credit relates to hiring from certain targeted groups. State workforce grants and apprenticeship programs may help, and they change often, so check with your state's labor or workforce development agency."},{"question":"Can upskilling be a practical alternative to hiring?","answer":"For many businesses it can be. Vacancies involve recruiting effort, coverage for open work, and time for a new hire to learn your systems. Upskilling builds on someone who already knows your business, though training and raises are also costs. Comparing both options using your own figures is the best approach."},{"question":"What should a small business track to measure training results?","answer":"Consider tracking staff turnover, time to fill open roles, overtime hours, productivity per team member, client retention, and accounts receivable aging. Reviewing these each quarter alongside your budget shows whether training is helping, and cash flow forecasting can show what you can sustain."},{"question":"How can I protect my investment in employee training?","answer":"Some owners tie raises to completed credentials, offer clear career paths, or use a repayment agreement if an employee leaves soon after training. Enforceability varies by state, so have an employment attorney review any agreement. Many employees also value seeing a path for growth."},{"question":"How should training be handled in payroll?","answer":"Raises, educational assistance, and reimbursements should be recorded correctly so W-2s and payroll tax filings are accurate. Written plan documents and course records support the tax treatment. Our payroll team can help you set this up and coordinate with your tax advisor."}]
 ---
 Imagine a business that posts a key opening and still has it unfilled months later. The pay is competitive, the schedule is fair, and strong candidates keep accepting other offers. Many owners treat this as a human resources challenge. It is also a cash flow and planning question, and one option often deserves more attention: building the skills you need in the people already on your team.
 
@@ -95,3 +96,30 @@ Payroll mechanics matter too. Raises, educational assistance, and reimbursements
 ## Build the team you need with the people you have
 
 If you would like to see how a training plan could fit your budget and cash flow, [book a training budget conversation](/contact) with our team. We will review your payroll and financials with you and help you weigh your options.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is employee training tax deductible for a business?**
+A: Often, yes. Training that maintains or improves skills an employee already uses in their current role is generally deductible as an ordinary and necessary business expense. Training that qualifies someone for a new trade or business is treated differently. Keep the course description, the invoice, and a note tying it to the person's job.
+
+**Q: How does Section 127 educational assistance work?**
+A: Section 127 allows an employer to provide educational assistance to employees tax-free under a written, nondiscriminatory plan. The current annual limit is $5,250 per employee. Owners with more than 5 percent of the business are limited to 5 percent of total benefits. Confirm current rules on IRS.gov or with your tax advisor.
+
+**Q: What is a working condition fringe benefit?**
+A: A working condition fringe benefit is property or a service an employer provides that the employee could have deducted had they paid for it personally. Job-related training can sometimes qualify. It is not limited by the Section 127 dollar amount, but documentation matters, so review each course with your tax advisor.
+
+**Q: Is there a federal tax credit for training current employees?**
+A: There is no broad federal tax credit specifically for training your existing staff. The Work Opportunity Tax Credit relates to hiring from certain targeted groups. State workforce grants and apprenticeship programs may help, and they change often, so check with your state's labor or workforce development agency.
+
+**Q: Can upskilling be a practical alternative to hiring?**
+A: For many businesses it can be. Vacancies involve recruiting effort, coverage for open work, and time for a new hire to learn your systems. Upskilling builds on someone who already knows your business, though training and raises are also costs. Comparing both options using your own figures is the best approach.
+
+**Q: What should a small business track to measure training results?**
+A: Consider tracking staff turnover, time to fill open roles, overtime hours, productivity per team member, client retention, and accounts receivable aging. Reviewing these each quarter alongside your budget shows whether training is helping, and cash flow forecasting can show what you can sustain.
+
+**Q: How can I protect my investment in employee training?**
+A: Some owners tie raises to completed credentials, offer clear career paths, or use a repayment agreement if an employee leaves soon after training. Enforceability varies by state, so have an employment attorney review any agreement. Many employees also value seeing a path for growth.
+
+**Q: How should training be handled in payroll?**
+A: Raises, educational assistance, and reimbursements should be recorded correctly so W-2s and payroll tax filings are accurate. Written plan documents and course records support the tax treatment. Our payroll team can help you set this up and coordinate with your tax advisor.
