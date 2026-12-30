@@ -46,7 +46,7 @@ With current books, you can plan an associate hire, a second office, or a partne
 ### Outsourced accounting and bookkeeping
 icon: Calculator
 
-Matter-based expense tracking traces costs to the case or client they support. Cash flow projections account for the gap between billing and collecting. See [outsourced accounting](/what-we-do/outsourced-accounting).
+Matter-based expense tracking ties every cost to the case or client it supports, so partners can see which matters carry which expenses. Monthly books stay current and organized. See [outsourced accounting](/what-we-do/outsourced-accounting).
 
 ### Trust account oversight
 icon: ShieldCheck
