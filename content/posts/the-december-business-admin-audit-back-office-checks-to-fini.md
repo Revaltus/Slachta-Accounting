@@ -1,14 +1,14 @@
 ---
 title: "Year-End Admin Checklist for Dentists"
 slug: the-december-business-admin-audit-back-office-checks-to-fini
-date: 2026-12-30
+date: 2026-12-01
 content_type: blog
 author: "Amy Slachta"
 excerpt: "A four-week year-end review for dental practices covering reconciliations, worker classification, 1099 readiness, payroll, equipment records, and Minnesota entity filings."
-image: dentist-reviewing-year-end-paperwork.jpg
+image: slachta-cpa-december-business-admin-for-dentists.png
 image_alt: "Dentist reviewing year-end financial paperwork at a desk in a dental office"
 tags: ["year-end planning", "dentists", "payroll", "bookkeeping"]
-categories: [c-2bd2c2, c-7d4e17]
+categories: [c-2bd2c2, c-f59a2c]
 meta_title: "Year-End Admin Checklist for Dentists | Slachta CPA"
 meta_description: "Review reconciliations, worker classification, 1099 readiness, payroll, and entity filings before year-end with this admin checklist for dental practices."
 target_keyword: "year-end business admin checklist"
@@ -18,6 +18,9 @@ schema_markup: "FAQPage"
 answer_block: "A year-end business admin checklist for dentists covers account reconciliations, worker classification, vendor W-9s and 1099 readiness, payroll and owner pay review, equipment in-service documentation, and entity filings. Working through these before December 31 helps your W-2 and 1099 forms get ready for the January filing deadlines and helps your books support what you file."
 faq_block: [{"question":"Do dentists have to issue a 1099 to every vendor?","answer":"No. A 1099-NEC generally applies to certain payments for services made to unincorporated individuals and partnerships above the reporting threshold, and to attorneys. Payments for goods such as supplies are often treated differently. A W-9 on file helps you see which category each vendor falls into, and your CPA can confirm."},{"question":"Is an associate dentist an employee or a contractor?","answer":"It depends on the facts of the relationship, not only the label in an agreement. The IRS looks at behavioral control, financial control, and the relationship between the parties. Because every practice is different, review the IRS guidance and talk with your CPA or an employment attorney before deciding."},{"question":"What should I do if I think a worker was classified incorrectly?","answer":"Start by documenting the facts of the working relationship, then talk with your CPA or an employment attorney before changing anything. The IRS offers resources for employers reviewing classification, and timing and state rules can matter. Reviewing in December gives you time to plan before filing season."},{"question":"Why does a credit card payment to a vendor not get a 1099-NEC?","answer":"Payments made by credit card or through a third-party network are generally reported by the payment processor on Form 1099-K. That is why it helps to know which payments went through which channel before you prepare forms. Confirm the details against current IRS instructions."},{"question":"What equipment records should I keep for a December purchase?","answer":"Keep the invoice, the delivery record, and a note showing the date the equipment was placed in service. Equipment generally needs to be placed in service, not just ordered or delivered, to be deducted for the year. Your CPA can advise on how your purchase is treated."},{"question":"Do Minnesota businesses have annual entity filings?","answer":"Minnesota businesses generally file an annual renewal with the Secretary of State, due by December 31. Confirm that your registered agent and office are current, any professional corporation or PLLC filings are up to date, and your Wisconsin registration is in good standing if you practice there."},{"question":"When should I start a year-end admin review?","answer":"Many practices start in the first week of December, or earlier if bookkeeping is behind. Reconciliations often take the longest and later steps build on them. Finishing by mid-December leaves time for a short review meeting before the holidays."}]
 ---
+
+*By Slachta CPA, LLC - An accounting and advisory firm serving clients in Minnesota, Wisconsin and nationwide*
+
 December is a busy month for dental practices, and equipment purchases and retirement contributions often get the most attention. Those matter. Alongside them, a short review of your back-office records can make January smoother. Worker classification, vendor W-9s, merchant account reconciliations, and payroll setup are good places to look.
 
 This is a four-week admin review built for dental practices. Slachta CPA has served business owners from Stillwater, Minnesota since 2005, including practices across Minnesota and Wisconsin. This article is general information, not tax or legal advice, so confirm details for your practice with your CPA.
@@ -31,8 +34,6 @@ December is also a practical time to gather missing items, because details are f
 ## Week one: reconcile every account to your practice management system
 
 Start with the numbers, because later steps build on them. Reconcile each bank account, credit card, merchant processor, and loan through the most recent statement, then compare your books to your practice management software.
-
-![Accountant comparing bank statements to accounting software on a laptop](/content-assets/bookkeeper-reconciling-accounts-laptop.jpg)
 
 Dental practices have a few areas worth a closer look:
 
