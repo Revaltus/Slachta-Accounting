@@ -117,24 +117,6 @@ A good list might look like this:
 
 Send the list to everyone the same day, and schedule a short check-in around mid-year so the plan can be adjusted.
 
-## Common Questions
-
-**When should a dentist hold a year-end business owner meeting?**
-
-Hold it in January, once December books are closed, and before tax season fills your CPA's calendar. Many owners also schedule a short check-in in June. If your practice has a partner or associate buy-in coming, move the meeting earlier so pay and valuation questions are settled first.
-
-**How is a business partner annual review different from a tax planning meeting?**
-
-A tax meeting asks how to reduce what you owe. A business partner annual review asks whether the practice is on track, what each owner takes, and what you will invest in. Tax planning is one agenda item inside it, not the whole conversation.
-
-**How much should a dental practice owner pay themselves?**
-
-There is no single percentage. For an S corporation, the salary should be reasonable for your role and hours, supported by documentation, with remaining profit taken as distributions. Your CPA should model several salary levels against your cash needs and retirement contributions before you set the number.
-
-**Do I need my financial advisor at the meeting?**
-
-It helps for the pay and retirement segments. Your advisor knows your personal goals, and your CPA knows the practice numbers. Having both present avoids decisions about contributions or distributions that look sensible in isolation but clash with each other.
-
 ## Book the meeting before your calendar fills
 
 Our team at Slachta Accounting & Consulting Services was founded in Stillwater, Minnesota in 2005, and our firm is led by a CPA who is a member of the Minnesota Society of CPAs. We work with dentists in Minnesota, Wisconsin, and across the country. If you would like a CPA to bring the numbers, the tax considerations, and the follow-up to your year-end meeting, [schedule your year-end planning meeting](/contact). You can also read more about [how we work with dentists](/who-we-serve/dentists) before you call.
