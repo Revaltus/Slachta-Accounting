@@ -165,22 +165,22 @@ Run each significant invoice through these questions in order. Stop at the first
 
 ![An accountant and a business owner reviewing invoices and a fixed asset schedule at a desk](/content-assets/accountant-reviewing-invoices-with-client.jpg)
 
-1. **Is it at or below your de minimis threshold per item or invoice?** If you made the election and the books treat it as an expense, it may be deductible.
-2. **Is it a new asset or an addition?** New equipment and additions are capitalized, then reviewed for Section 179 or bonus depreciation.
-3. **What is the unit of property?** Identify the building system or the functional equipment unit being worked on.
-4. **Does it fix a pre-existing defect, add capacity or efficiency, or materially improve quality?** If yes, it is a betterment. Capitalize.
-5. **Does it replace a major component, rebuild to like-new, or follow a casualty loss?** If yes, it is a restoration. Capitalize.
-6. **Does it change the property's use?** If yes, it is an adaptation. Capitalize.
-7. **Is it recurring work you expected to do more than once in the property's class life?** The routine maintenance safe harbor may apply.
-8. **Is the building's total spending for the year within the small taxpayer safe harbor cap?** If so, consider the election.
-9. **Was the work done as part of a larger project?** If so, expect to capitalize the related costs too.
+ 1. **Is it at or below your de minimis threshold per item or invoice?** If you made the election and the books treat it as an expense, it may be deductible.
+ 2. **Is it a new asset or an addition?** New equipment and additions are capitalized, then reviewed for Section 179 or bonus depreciation.
+ 3. **What is the unit of property?** Identify the building system or the functional equipment unit being worked on.
+ 4. **Does it fix a pre-existing defect, add capacity or efficiency, or materially improve quality?** If yes, it is a betterment. Capitalize.
+ 5. **Does it replace a major component, rebuild to like-new, or follow a casualty loss?** If yes, it is a restoration. Capitalize.
+ 6. **Does it change the property's use?** If yes, it is an adaptation. Capitalize.
+ 7. **Is it recurring work you expected to do more than once in the property's class life?** The routine maintenance safe harbor may apply.
+ 8. **Is the building's total spending for the year within the small taxpayer safe harbor cap?** If so, consider the election.
+ 9. **Was the work done as part of a larger project?** If so, expect to capitalize the related costs too.
 10. **Do you have documentation?** Keep the invoice, a description of what was replaced, and before-and-after notes or photos.
 
 Steps one and ten matter most in practice. The first handles many small purchases, and the last is what supports your position if the IRS asks questions. Reviewing your fixed asset schedule and expected purchases together once a year is a helpful habit.
 
 ## How our team approaches it
 
-Slachta Accounting & Consulting Services was founded in 2005 in Stillwater, Minnesota, and works with business owners across Minnesota, Wisconsin, and nationwide. Our founder is a CPA and a member of the Minnesota Society of CPAs.
+Slachta CPA was founded in 2005 in Stillwater, Minnesota, and works with business owners across Minnesota, Wisconsin, and nationwide. Our founder is a CPA and a member of the Minnesota Society of CPAs.
 
 Our team helps owners think through classification before a purchase is made, so decisions reflect the full-year picture. A review that fits in one meeting covers three things: the fixed asset schedule, the safe harbor elections on your latest return, and the purchases planned for the coming year.
 
