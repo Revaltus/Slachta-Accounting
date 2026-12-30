@@ -24,11 +24,9 @@ Faith holds a BS in Accounting from Iowa State University.
 
 **Professional Affiliations:** Member of Team Women
 
-**Community Involvement:** 
+**Outside the Office**
 
-Faith has previously served on various boards for her children's activities.
-
-She enjoys reading and nearly any craft, especially crochet and embroidery. Her favorite pastime would be walking the beach in search of shells, but as a Minnesota resident she makes do with her yarn and thread. She likes figuring out a crochet pattern and proving to herself that she can do it, and she finds reconciling a tricky account for a client just as rewarding.
+Faith has previously served on various boards for her children's activities. She enjoys reading and nearly any craft, especially crochet and embroidery. Her favorite pastime would be walking the beach in search of shells, but as a Minnesota resident she makes do with her yarn and thread. She likes figuring out a crochet pattern and proving to herself that she can do it, and she finds reconciling a tricky account for a client just as rewarding.
 
 
 ---
