@@ -16,6 +16,7 @@ secondary_keywords: ["owner compensation and distributions", "business partner a
 canonical_url: https://www.slachtacpa.com/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
 answer_block: "A year-end business owner meeting is a structured 90-minute session in January where you review last year's results, set measurable targets, discuss owner pay and distributions, and plan major purchases. For dentists, it should cover collections and production, overhead, owner compensation, and retirement contributions. End with a written action list that names who does what and by when."
+faq_block: [{"question":"When should a dentist hold a year-end business owner meeting?","answer":"Many owners hold it in January, once December books are closed and before tax season fills the calendar. A short mid-year check-in is also helpful. If a partner or associate buy-in is coming up, consider meeting earlier so pay and valuation questions are discussed first."},{"question":"How is a business partner annual review different from a tax planning meeting?","answer":"A tax planning meeting focuses on what you owe and how to plan for it. A business partner annual review asks whether the practice is on track, what each owner takes, and what you will invest in. Tax planning is one agenda item inside it."},{"question":"What should I bring to a year-end business owner meeting?","answer":"Bring your December financial statements with a prior-year comparison, production and collections reports by provider, a payroll summary, loan statements, retirement plan statements, and a list of purchases or hires you are considering. Current books make the meeting far more productive."},{"question":"How are owner pay and distributions decided for a dental practice?","answer":"It depends on your entity type, your role, your cash flow, and current IRS guidance. For S corporations, the IRS generally expects reasonable compensation through payroll before distributions. Your CPA can review your specific facts and discuss options before you set a schedule."},{"question":"Should my financial advisor attend the meeting?","answer":"It often helps for the owner pay and retirement segments. Your advisor knows your personal goals, and your CPA knows the practice numbers. Having both present supports decisions about contributions and distributions that work together."},{"question":"What should the written action list include?","answer":"Each decision should be written as an action with an owner and a due date, such as setting a draw schedule, calendaring estimated payments, or reviewing retirement options. Send it to everyone the same day and revisit it at a mid-year check-in."}]
 ---
 Busy dental owners often make major financial decisions between patients. A new piece of equipment might be approved while a representative is in town, or a pay change might come up when a team member raises a concern. Each choice can make sense on its own, and looking at them together gives a clearer picture. One structured meeting in January can help.
 
@@ -120,3 +121,24 @@ Send the list to everyone the same day, and schedule a short check-in around mid
 ## Book the meeting before your calendar fills
 
 Our team at Slachta Accounting & Consulting Services was founded in Stillwater, Minnesota in 2005, and our firm is led by a CPA who is a member of the Minnesota Society of CPAs. We work with dentists in Minnesota, Wisconsin, and across the country. If you would like a CPA to bring the numbers, the tax considerations, and the follow-up to your year-end meeting, [schedule your year-end planning meeting](/contact). You can also read more about [how we work with dentists](/who-we-serve/dentists) before you call.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: When should a dentist hold a year-end business owner meeting?**
+A: Many owners hold it in January, once December books are closed and before tax season fills the calendar. A short mid-year check-in is also helpful. If a partner or associate buy-in is coming up, consider meeting earlier so pay and valuation questions are discussed first.
+
+**Q: How is a business partner annual review different from a tax planning meeting?**
+A: A tax planning meeting focuses on what you owe and how to plan for it. A business partner annual review asks whether the practice is on track, what each owner takes, and what you will invest in. Tax planning is one agenda item inside it.
+
+**Q: What should I bring to a year-end business owner meeting?**
+A: Bring your December financial statements with a prior-year comparison, production and collections reports by provider, a payroll summary, loan statements, retirement plan statements, and a list of purchases or hires you are considering. Current books make the meeting far more productive.
+
+**Q: How are owner pay and distributions decided for a dental practice?**
+A: It depends on your entity type, your role, your cash flow, and current IRS guidance. For S corporations, the IRS generally expects reasonable compensation through payroll before distributions. Your CPA can review your specific facts and discuss options before you set a schedule.
+
+**Q: Should my financial advisor attend the meeting?**
+A: It often helps for the owner pay and retirement segments. Your advisor knows your personal goals, and your CPA knows the practice numbers. Having both present supports decisions about contributions and distributions that work together.
+
+**Q: What should the written action list include?**
+A: Each decision should be written as an action with an owner and a due date, such as setting a draw schedule, calendaring estimated payments, or reviewing retirement options. Send it to everyone the same day and revisit it at a mid-year check-in.
