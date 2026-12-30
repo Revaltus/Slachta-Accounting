@@ -21,7 +21,7 @@ Imagine a business owner receives an invoice for a roof, another for a building 
 
 This article is general information, not tax advice. Your facts matter, so please review specific purchases with a qualified tax professional.
 
-## Why the repair question costs dental practices real money
+## Why the repair question matters for your business
 
 A repair is generally deducted in the year you pay for it. A capital improvement is added to the asset's cost and recovered over time through depreciation, which can span many years for a building. The choice affects your taxable income and your cash flow, so it is worth understanding.
 
