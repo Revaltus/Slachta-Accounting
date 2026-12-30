@@ -18,17 +18,17 @@ llm_citation_note: ""
 <!-- block: intro-text | variant: centered -->
 ## Faith Bruce, CPA-Inactive - Client Service Manager
 
-Faith began her career in public accounting, performing audits and preparing financial reports for many different types of entities. She eventually narrowed her focus to non-profit organizations and universities. Because most of these organizations have summer year ends, she also had time in the winter to join the seasonal individual tax return team. Detail-oriented by nature, Faith has also learned to keep the big picture in view.
+Faith began her career in public accounting, performing audits and preparing financial reports for many different types of entities. She eventually narrowed her focus to non-profit organizations and universities. Because most of these organizations have summer year ends, she also had time in the winter to join the seasonal individual tax return team. Detail-oriented by nature, Faith has also learned to keep the big picture in view. After taking a break to raise her three children, she is glad to be putting her skills to work again now that they are all independent.
 
 Faith holds a BS in Accounting from Iowa State University.
 
-After taking a break to raise her three children, Faith is glad to be putting her skills to work again now that they are all independent.
-
 **Professional Affiliations:** Member of Team Women
 
-**Community Involvement:** Faith has previously served on various boards for her children's activities.
+**Community Involvement:** 
 
-Outside the office, Faith enjoys reading and nearly any craft, especially crochet and embroidery. Her favorite pastime would be walking the beach in search of shells, but as a Minnesota resident she makes do with her yarn and thread. She likes figuring out a crochet pattern and proving to herself that she can do it, and she finds reconciling a tricky account for a client just as rewarding.
+Faith has previously served on various boards for her children's activities.
+
+She enjoys reading and nearly any craft, especially crochet and embroidery. Her favorite pastime would be walking the beach in search of shells, but as a Minnesota resident she makes do with her yarn and thread. She likes figuring out a crochet pattern and proving to herself that she can do it, and she finds reconciling a tricky account for a client just as rewarding.
 
 
 ---
