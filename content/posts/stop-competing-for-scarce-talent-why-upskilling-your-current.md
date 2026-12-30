@@ -1,14 +1,14 @@
 ---
 title: "Upskilling Your Team During a Labor Shortage"
 slug: stop-competing-for-scarce-talent-why-upskilling-your-current
-date: 2026-12-30
+date: 2026-12-01
 content_type: blog
 author: "Amy Slachta"
 excerpt: "Hiring is competitive right now. Learn how investing in your current team can help, and which tax rules business owners commonly review when planning employee training."
-image: dental-team-training-meeting.jpg
+image: slachta-cpa-upskilling-your-team.png
 image_alt: "Business owner and team members meeting together in an office"
 tags: ["Business Owners", "Workforce", "Tax Planning", "Cash Flow"]
-categories: [c-2bd2c2, c-f59a2c]
+categories: [c-f59a2c]
 meta_title: "Upskilling Employees During a Labor Shortage"
 meta_description: "Upskilling employees in a labor shortage can be a practical alternative to hiring. Slachta CPA explains training deductions, Section 127, and budgeting."
 target_keyword: "upskilling employees labor shortage"
@@ -18,6 +18,9 @@ schema_markup: "FAQPage"
 answer_block: "Upskilling employees during a labor shortage can be a practical alternative to recruiting, because it builds on people who already know your business. Job-related training is generally deductible, and Section 127 allows employers to provide educational assistance, currently up to $5,250 per employee per year, tax-free to the employee under a written plan."
 faq_block: [{"question":"Is employee training tax deductible for a business?","answer":"Often, yes. Training that maintains or improves skills an employee already uses in their current role is generally deductible as an ordinary and necessary business expense. Training that qualifies someone for a new trade or business is treated differently. Keep the course description, the invoice, and a note tying it to the person's job."},{"question":"How does Section 127 educational assistance work?","answer":"Section 127 allows an employer to provide educational assistance to employees tax-free under a written, nondiscriminatory plan. The current annual limit is $5,250 per employee. Owners with more than 5 percent of the business are limited to 5 percent of total benefits. Confirm current rules on IRS.gov or with your tax advisor."},{"question":"What is a working condition fringe benefit?","answer":"A working condition fringe benefit is property or a service an employer provides that the employee could have deducted had they paid for it personally. Job-related training can sometimes qualify. It is not limited by the Section 127 dollar amount, but documentation matters, so review each course with your tax advisor."},{"question":"Is there a federal tax credit for training current employees?","answer":"There is no broad federal tax credit specifically for training your existing staff. The Work Opportunity Tax Credit relates to hiring from certain targeted groups. State workforce grants and apprenticeship programs may help, and they change often, so check with your state's labor or workforce development agency."},{"question":"Can upskilling be a practical alternative to hiring?","answer":"For many businesses it can be. Vacancies involve recruiting effort, coverage for open work, and time for a new hire to learn your systems. Upskilling builds on someone who already knows your business, though training and raises are also costs. Comparing both options using your own figures is the best approach."},{"question":"What should a small business track to measure training results?","answer":"Consider tracking staff turnover, time to fill open roles, overtime hours, productivity per team member, client retention, and accounts receivable aging. Reviewing these each quarter alongside your budget shows whether training is helping, and cash flow forecasting can show what you can sustain."},{"question":"How can I protect my investment in employee training?","answer":"Some owners tie raises to completed credentials, offer clear career paths, or use a repayment agreement if an employee leaves soon after training. Enforceability varies by state, so have an employment attorney review any agreement. Many employees also value seeing a path for growth."},{"question":"How should training be handled in payroll?","answer":"Raises, educational assistance, and reimbursements should be recorded correctly so W-2s and payroll tax filings are accurate. Written plan documents and course records support the tax treatment. Our payroll team can help you set this up and coordinate with your tax advisor."}]
 ---
+
+*By Slachta CPA, LLC - An accounting and advisory firm serving clients in Minnesota, Wisconsin and nationwide*
+
 Imagine a business that posts a key opening and still has it unfilled months later. The pay is competitive, the schedule is fair, and strong candidates keep accepting other offers. Many owners treat this as a human resources challenge. It is also a cash flow and planning question, and one option often deserves more attention: building the skills you need in the people already on your team.
 
 This post covers the costs that come with open roles, where training can help, and the tax rules owners commonly review when they plan for it. It is general information, so please talk with your tax advisor about your own situation.
