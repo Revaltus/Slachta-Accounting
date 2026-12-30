@@ -66,7 +66,7 @@ We work with your financial advisor on SIMPLE IRA, SEP, or 401(k) with profit sh
 ### CFO-level guidance
 icon: ChartLine
 
-You get KPI tracking for production, collections, overhead, and new patients, plus budgeting and cash flow forecasting that accounts for reimbursement lag. It also covers associate compensation, a second location, or a future sale, without a full-time CFO on payroll.
+You get KPI tracking for production, collections, overhead, and new patients, plus budgeting and cash flow management that accounts for reimbursement lag. It also covers associate compensation, a second location, or a future sale, without a full-time CFO on payroll.
 
 <!-- block: stats-bar | variant: 3-up -->
 ## Experience with dentists since 2005
