@@ -1,41 +1,43 @@
 ---
-title: "Repairs vs capital improvements for dentists: how to classify spending and deduct more this year"
+title: "Repairs vs. Capital Improvements: How to Classify Business Spending"
 slug: understanding-the-difference-between-repairs-and-capital-imp
 date: 2026-12-30
 content_type: article
 author: "Amy Slachta"
-excerpt: "The IRS tangible property regulations decide whether a roof patch, an HVAC repair, or a new compressor is deducted now or depreciated for decades. Here is the framework dental practice owners can use before the invoice is paid."
+excerpt: "The IRS tangible property regulations help determine whether a roof patch, an HVAC repair, or a new piece of equipment is deducted now or depreciated over time. Here is the framework business owners can use before the invoice is paid."
 image: dental-office-treatment-room-equipment.jpg
-image_alt: "A dental treatment room with an exam chair, overhead light, and delivery unit"
-tags: ["Tax planning", "Dentists", "Depreciation", "Business tax"]
+image_alt: "A business owner reviewing equipment and building maintenance records"
+tags: ["Tax planning", "Business owners", "Depreciation", "Business tax"]
 categories: [c-2bd2c2, c-e0bc0a]
-meta_title: "Repairs vs Capital Improvements for Dentists | Slachta"
-meta_description: "Repairs vs capital improvements for dentists: apply the IRS betterment, restoration, and adaptation tests, use the safe harbors, and deduct more this year."
+meta_title: "Repairs vs Capital Improvements for Business Owners | Slachta"
+meta_description: "Repairs vs capital improvements for business owners: learn the IRS betterment, restoration, and adaptation tests and how safe harbors can simplify classification."
 target_keyword: "repairs vs capital improvements"
-secondary_keywords: ["capitalize vs expense", "tangible property regulations", "de minimis safe harbor election", "routine maintenance safe harbor", "repairs vs capital improvements for Dentists"]
+secondary_keywords: ["capitalize vs expense", "tangible property regulations", "de minimis safe harbor election", "routine maintenance safe harbor", "repairs vs capital improvements for business owners"]
 canonical_url: https://www.slachtacpa.com/resources/understanding-the-difference-between-repairs-and-capital-imp
 schema_markup: "FAQPage"
-answer_block: "A repair keeps property in its ordinary operating condition and is deducted when paid. A capital improvement is a betterment, restoration, or adaptation of the property, so it is capitalized and depreciated, unless Section 179, bonus depreciation, or a safe harbor such as the $2,500 de minimis election lets you deduct it sooner."
+answer_block: "A repair keeps property in its ordinary operating condition and is generally deducted when paid. A capital improvement is a betterment, restoration, or adaptation of the property, so it is generally capitalized and depreciated, unless Section 179, bonus depreciation, or a safe harbor such as the de minimis election allows a deduction sooner."
 ---
-A dental practice owner in Stillwater gets a $48,000 invoice for a new roof over the office. The same week, the front-desk manager hands over a $2,300 bill for a compressor rebuild and a stack of smaller supply and equipment invoices. Which of these can be deducted this year, and which have to be spread over decades? The answer changes the tax bill by thousands of dollars, and the IRS has a specific rulebook for it. This guide walks through that rulebook the way a CPA would at a year-end planning meeting, using the purchases dentists actually make.
+Imagine a business owner receives an invoice for a roof, another for a building system repair, and a third for equipment service. Which costs are deducted this year, and which are spread over several years? The IRS has a framework for answering that question, and it applies to business owners in every industry. This guide walks through it in plain terms so you can have a more informed conversation with your tax advisor before an invoice is paid.
+
+This article is general information, not tax advice. Your facts matter, so please review specific purchases with a qualified tax professional.
 
 ## Why the repair question costs dental practices real money
 
-A repair is deducted in the year you pay for it. A capital improvement is added to the asset's cost and recovered through depreciation, which for a building is 39 years. The difference in first-year cash is large. Take that $48,000 roof. If it is capitalized and depreciated straight-line over 39 years, the deduction is roughly $1,230 a year. At a combined 35 percent tax rate, that is about $430 of tax savings in year one. If the same roof qualifies for immediate expensing, the savings are closer to $16,800 in year one.
+A repair is generally deducted in the year you pay for it. A capital improvement is added to the asset's cost and recovered over time through depreciation, which can span many years for a building. The choice affects your taxable income and your cash flow, so it is worth understanding.
 
-Dentists feel this more than most owners because their spending is so physical. A practice carries a building or a build-out, a plumbing and vacuum system, compressors, sterilization equipment, imaging, and cabinetry. All of it wears out, gets patched, and eventually gets replaced. Every one of those events forces the same question.
+Nearly every business owns something that wears out: a building or leased space, building systems, equipment, vehicles, or furniture. Each time one of those assets is patched, rebuilt, or replaced, the same question comes up.
 
-The rules come from the IRS tangible property regulations, finalized in 2013 and generally effective for tax years beginning in 2014. The [IRS summary of the tangible property final regulations](https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations) is the best starting point if you want the primary source. [IRS Publication 535](https://www.irs.gov/publications/p535) covers business expenses in general, and [Publication 946](https://www.irs.gov/publications/p946) covers depreciation.
+The rules come from the IRS tangible property regulations. The [IRS summary of the tangible property final regulations](https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations) is the best starting point if you want the primary source. [IRS Publication 535](https://www.irs.gov/publications/p535) covers business expenses in general, and [Publication 946](https://www.irs.gov/publications/p946) covers depreciation.
 
-The framework is more mechanical than most owners expect. Once you know the tests, the classification of most invoices takes a few minutes.
+The framework is more structured than many owners expect. Once you know the tests, classifying most invoices becomes a straightforward exercise.
 
 ## Start with the unit of property
 
-The tests below do not ask whether the spending improved your practice. They ask whether it improved a specific unit of property, so you have to define the unit first.
+The tests below ask whether spending improved a specific unit of property, so the first step is to define the unit.
 
-For a building, the unit of property is the building structure plus nine building systems: HVAC, plumbing, electrical, escalators, elevators, fire protection and alarm, security, gas distribution, and a catch-all for other systems. Each system is tested on its own. Replacing a rooftop HVAC unit is measured against the HVAC system, not against the whole building. That distinction helps you, because a $9,000 part looks smaller against a single system than it would against the entire structure only in some cases and larger in others. You need to know which comparison the IRS will make.
+For a building, the unit of property is generally the building structure plus a set of building systems, such as HVAC, plumbing, electrical, fire protection and alarm, security, and gas distribution. Each system is tested on its own. Work on an HVAC unit is measured against the HVAC system, not against the whole building.
 
-For equipment, the unit of property is generally a group of components that are functionally interdependent. A treatment chair and its delivery unit may be treated as one unit, so replacing the delivery unit is tested against that combined setup. A digital panoramic X-ray machine and its sensor work the same way.
+For equipment, the unit of property is generally a group of components that are functionally interdependent. Replacing one component is tested against the combined setup it belongs to.
 
 ## The three tests that force capitalization
 
@@ -46,10 +48,10 @@ The regulations say that if spending results in a betterment, restoration, or ad
 Spending is a betterment if it does one of three things:
 
 - Fixes a material condition or defect that existed before you acquired the property, or arose during production.
-- Results in a material addition, such as adding square footage or a new operatory.
+- Results in a material addition, such as adding square footage or a new work area.
 - Materially increases the capacity, productivity, efficiency, strength, or quality of the property.
 
-If you replace a failing 1990s compressor with a quieter unit that supports two additional operatories, you have increased capacity. That is a betterment. If you replace a worn belt on the same compressor, you have restored it to its prior condition, which is a repair.
+As a hypothetical, replacing an aging machine with a larger unit that supports more capacity may be a betterment. Replacing a worn belt on the same machine generally keeps it in its prior condition, which is typically a repair.
 
 ### Restoration
 
@@ -64,26 +66,24 @@ The phrase "major component" is where most disputes live. The regulations do not
 
 ### Adaptation
 
-Spending is an adaptation if it converts the property to a use that is not consistent with its intended ordinary use when you placed it in service. A dentist converting a former retail storefront into clinical space is the classic example. The conversion costs are capitalized even if each individual task looks like routine work.
+Spending is an adaptation if it converts the property to a use that is not consistent with its intended ordinary use when you placed it in service. A business owner converting a former retail storefront into office or production space is a common example. The conversion costs are capitalized even if each individual task looks like routine work.
 
-## Dental office purchases sorted into expense or capitalize
+## Common purchases sorted into expense or capitalize
 
-Here is how common purchases tend to fall. Your facts can change the result, but this is the usual direction.
+Here is how common purchases tend to fall. Your facts can change the result, so treat this as a general illustration.
 
-| Purchase | Typical cost | Usual treatment | Why |
-|---|---|---|---|
-| Dental handpiece replacement | $1,200 each | Expense | Under de minimis threshold if election is made |
-| Replacing a failed compressor belt and filter | $400–$900 | Expense | Keeps property operating, no betterment |
-| Patching a flat roof leak | $1,800 | Expense | Restores prior condition, not a major component |
-| Repainting treatment rooms | $6,000 | Expense | Cosmetic, routine upkeep |
-| Replacing a roof | $48,000 | Capitalize | Restoration of a major component |
-| New rooftop HVAC unit | $38,000 | Capitalize | Replaces major component of HVAC system |
-| Intraoral scanner | $24,000 | Capitalize | New equipment, depreciable |
-| Digital panoramic X-ray | $45,000 | Capitalize | New equipment, depreciable |
-| New operatory plumbing and cabinetry in leased space | $60,000 | Capitalize | Leasehold improvement, often 15-year property |
-| Replacing a few damaged ceiling tiles | $700 | Expense | Minor, no material improvement |
+| Purchase | Usual treatment | Why |
+|---|---|---|
+| Replacing a worn belt or filter on equipment | Expense | Keeps property operating, no betterment |
+| Patching a roof leak | Expense | Restores prior condition, not a major component |
+| Repainting interior rooms | Expense | Cosmetic, routine upkeep |
+| Replacing an entire roof | Capitalize | Restoration of a major component |
+| Replacing a major HVAC component | Capitalize | Replaces a major part of a building system |
+| New equipment | Capitalize | New asset, generally depreciable |
+| Build-out of leased space | Capitalize | Leasehold improvement |
+| Replacing a few damaged ceiling tiles | Expense | Minor, no material improvement |
 
-Notice that dollar amount is not the test. A $5,000 repair can be deductible and a $2,500 purchase can be capitalized if it is a new asset. Cost only matters inside the safe harbors, covered next.
+Cost alone is not the test. A costly repair can still be deductible, and a modest purchase can still be capitalized if it is a new asset. Cost matters mainly inside the safe harbors, covered next.
 
 ## Three safe harbors that keep small spending off the fixed asset schedule
 
@@ -91,16 +91,16 @@ The regulations include three safe harbors that let you deduct spending that mig
 
 ### De minimis safe harbor election
 
-This one is the workhorse for dental practices. If your business does not have an audited financial statement, you can elect to expense any item or invoice that costs $2,500 or less. Businesses with an applicable financial statement use a $5,000 threshold, but most dental practices fall in the first group.
+This election is a workhorse for many small and mid-sized businesses. If your business does not have an audited financial statement, you can elect to expense items or invoices at or below an IRS-set dollar threshold. Businesses with an applicable financial statement use a different threshold. Confirm the current amounts on IRS.gov.
 
 The details matter:
 
 - The election is made every year by attaching a statement to a timely filed original return, including extensions. You cannot make it on an amended return.
-- The practice has to treat these items as expenses on its books and records, consistent with its regular accounting procedure.
+- The business has to treat these items as expenses on its books and records, consistent with its regular accounting procedure.
 - The threshold applies per invoice or per item, as substantiated by the invoice, not per project.
 - Once you make the election, it applies to all qualifying purchases for the year. You cannot pick and choose.
 
-For a practice buying handpieces, monitors, small instruments, office furniture, and replacement parts, this election removes dozens of small capitalization questions at once. It is also why the bookkeeping side matters. If the books record a $2,400 purchase as equipment and the return treats it as an expense, you have an inconsistency that undercuts the election. Clean coding in your [outsourced accounting](/what-we-do/outsourced-accounting) setup is what makes the election defensible.
+For a business buying small tools, monitors, office furniture, and replacement parts, this election can remove many small capitalization questions at once. It also shows why the bookkeeping side matters. When the books and the return treat a purchase the same way, the election is easier to support. Consistent coding in your [outsourced accounting](/what-we-do/outsourced-accounting) setup helps make that possible.
 
 ### Routine maintenance safe harbor
 
@@ -110,53 +110,53 @@ This helps with things like periodic servicing of HVAC, regular recoating of a f
 
 ### Small taxpayer safe harbor for buildings
 
-If your practice owns or leases a building and meets three conditions, you can elect to deduct all repairs, maintenance, and improvements to that building for the year, up to a cap:
+If your business owns or leases a building and meets three conditions, you can elect to deduct repairs, maintenance, and improvements to that building for the year, up to a cap:
 
-- Average annual gross receipts of $10 million or less over the prior three years.
-- A building with an unadjusted basis of $1 million or less (or, for a lessee, annual rent of $1 million or less).
-- Total annual spending on the building not exceeding the lesser of $10,000 or 2 percent of the building's unadjusted basis.
+- Average annual gross receipts at or below an IRS limit over the prior three years.
+- A building with an unadjusted basis (or, for a lessee, annual rent) at or below an IRS limit.
+- Total annual spending on the building within a cap tied to the lesser of a fixed dollar amount or a percentage of the building's unadjusted basis.
 
-The cap is the catch. A building with a $600,000 basis allows 2 percent, or $12,000, but the $10,000 limit controls. Spend $10,001 and the safe harbor is gone for that building for that year, including for items that would otherwise have qualified. It is an annual election made on the return, and it is tested building by building. Many dentists hold the real estate in a separate LLC, so the test runs at that entity level, not the practice level.
+The cap is important. If spending on a building exceeds it, the safe harbor is not available for that building for that year. It is an annual election made on the return, and it is tested building by building. If a separate entity owns the building, the test runs at that entity level, not the operating business level.
 
-## Worked examples: roof, HVAC, and a compressor
+## Hypothetical examples: roof, HVAC, and equipment
 
-Abstract tests make more sense with numbers. These are hypothetical scenarios built from the kinds of invoices a dental practice sees.
+The tests make more sense in context. These are hypothetical scenarios for illustration only, not descriptions of any real situation.
 
 ### Roof patch versus roof replacement
 
-A practice owner pays $1,800 to patch a flashing leak over the sterilization room. The roof is otherwise sound. This is a repair, deducted this year.
+Suppose a business owner has a small leak patched on an otherwise sound roof. That would generally be a repair, deducted when paid.
 
-Separately, the owner replaces the entire membrane and decking for $48,000. Replacing a major component of the roof is a restoration, so the cost is capitalized. Here a second layer of analysis applies. Roofs on nonresidential buildings can qualify for Section 179 expensing, so capitalizing for the repair tests does not necessarily mean slow depreciation.
+Now suppose the owner replaces the entire roof membrane and decking. Replacing a major component of the roof is generally a restoration, so the cost is capitalized. A second layer of analysis then applies: certain roof improvements on nonresidential buildings can qualify for Section 179 expensing, so capitalizing does not always mean slow recovery.
 
-One trap: if the $1,800 patch happens during the same project as the replacement, it is no longer a standalone repair. Costs that are directly connected to an improvement are capitalized along with it.
+One caution: if a patch is done as part of the same project as a replacement, it may no longer stand alone as a repair. Costs directly connected to an improvement are generally capitalized along with it.
 
 ### HVAC repair versus new system
 
-A blower motor fails in January, and a technician replaces it for $3,200. Replacing a single motor is unlikely to be a major component of the HVAC system, and the system is back to its prior condition. Expense it.
+Suppose a blower motor fails and is replaced. A single motor is unlikely to be a major component of the HVAC system, and the system returns to its prior condition. That points toward a repair.
 
-In a different year, the owner replaces a failing rooftop unit that serves the whole clinical floor for $38,000. That is a major component of the HVAC system, and the new unit probably improves efficiency. Capitalize it, then look at Section 179 for recovery in the same year. Minnesota winters make this scenario a regular event, and the invoices tend to arrive at the worst time for cash flow.
+In a different scenario, a business replaces a rooftop unit that serves most of the building. That is likely a major component and may improve efficiency, which points toward capitalizing. Section 179 or bonus depreciation may then allow recovery sooner.
 
-### Compressor rebuild
+### Equipment rebuild
 
-A dental air compressor is rebuilt for $2,200 with new seals, a new pump head, and fresh oil. Does it extend the unit's life or merely keep it running? The same logic applies to a vehicle engine overhaul. A rebuild that returns the machine to its original operating level without increasing capacity usually keeps its repair character. A rebuild that effectively makes the machine new after its useful life has ended pushes toward restoration. The size of the bill relative to the replacement cost is a useful signal, and documentation from the service vendor describing what was replaced is better evidence than the total alone.
+Suppose a piece of equipment is rebuilt with new seals, a new pump head, and fresh oil. Does the work extend its life or simply keep it running? A rebuild that returns the machine to its prior operating level without adding capacity generally keeps its repair character. A rebuild that effectively makes the machine new after its useful life has ended points toward restoration. Documentation from the service vendor describing what was replaced is often better support than the total cost alone.
 
 ## When capitalizing is the right answer: Section 179 and bonus depreciation
 
 Capitalizing does not mean waiting decades. Two provisions often let you deduct capitalized equipment and certain improvements in the year you place them in service.
 
-**Section 179** lets you expense qualifying property up to an annual dollar limit, with a phase-out once total purchases pass a threshold. Equipment, off-the-shelf software, and certain building improvements such as roofs, HVAC, fire protection, alarms, and security systems on nonresidential property can qualify. The deduction cannot exceed the business's taxable income from active operations for the year.
+**Section 179** lets you expense qualifying property up to an annual dollar limit, with a phase-out once total purchases pass a threshold. Equipment, off-the-shelf software, and certain building improvements such as roofs, HVAC, fire protection, alarms, and security systems on nonresidential property can qualify. The deduction generally cannot exceed the business's taxable income from active operations for the year.
 
-**Bonus depreciation** allows a percentage of the cost of qualifying property to be deducted immediately, without the income limit that Section 179 carries. Qualified improvement property, which covers most interior improvements to a nonresidential building made after it was first placed in service, is a 15-year asset and generally bonus-eligible. That is how a $60,000 operatory build-out in leased space can often be deducted quickly.
+**Bonus depreciation** allows a percentage of the cost of qualifying property to be deducted immediately, without the income limit that Section 179 carries. Qualified improvement property, which covers most interior improvements to a nonresidential building made after it was first placed in service, is generally bonus-eligible.
 
-Both the dollar limits and the bonus percentage have changed in recent years, so we confirm current figures before advising on a specific purchase. [Publication 946](https://www.irs.gov/publications/p946) lists the current rules. State rules also matter. Minnesota has its own treatment of bonus depreciation and Section 179 that differs from the federal return, so the full picture requires modeling both.
+Federal legislation enacted in 2025 changed both the Section 179 limits and the bonus depreciation rules, and the result can depend on when property was acquired and placed in service. [Publication 946](https://www.irs.gov/publications/p946) and the IRS website list the current rules. State rules also matter. Minnesota, for example, treats bonus depreciation and Section 179 differently from the federal return, so the full picture involves both.
 
-There is a strategy question underneath all of this. Deducting everything now is not always the best move. A practice with a low-income year, or an owner who expects higher rates later, may prefer slower recovery. This is where [year-round tax planning](/what-we-do/tax-plus) earns its keep: you decide the timing before the purchase, not after the invoice is paid.
+There is a strategy question underneath all of this. Deducting everything now is not always the preferred approach. A business with a low-income year, or an owner who expects higher rates later, may prefer slower recovery. This is where [year-round tax planning](/what-we-do/tax-plus) earns its keep: you decide the timing before the purchase, not after the invoice is paid.
 
 ## What misclassification costs
 
-Getting this wrong runs in both directions. Over-expensing something that should have been capitalized can lead to disallowed deductions, back taxes, interest, and accuracy penalties on audit. Over-capitalizing something that was a repair means you paid more tax than necessary, and the deduction sits on a depreciation schedule instead of working for you.
+Classification can land in either direction, and both have consequences. Expensing something that should have been capitalized can lead to adjustments, interest, and penalties if a return is examined. Capitalizing something that was a repair can mean the deduction is spread over more years than necessary.
 
-The fix for past errors is usually a change in accounting method, filed with Form 3115, rather than amended returns. The IRS treats many tangible property corrections as automatic changes, which lets you catch up the missed deductions through an adjustment in the current year. A practice that has capitalized every invoice over $500 for ten years, for example, may be sitting on deductions it could claim now. The reverse also happens, and it is better to correct it voluntarily than to have an examiner do it.
+If a classification approach needs to change, the path is often an accounting method change filed with Form 3115, rather than amended returns. The IRS treats many tangible property changes as automatic, which allows an adjustment in the current year. Our team can help you evaluate whether a review of your fixed asset schedule makes sense.
 
 ## A decision checklist before you pay the invoice
 
@@ -164,43 +164,23 @@ Run each significant invoice through these questions in order. Stop at the first
 
 ![An accountant and a business owner reviewing invoices and a fixed asset schedule at a desk](/content-assets/accountant-reviewing-invoices-with-client.jpg)
 
-1. **Is it under $2,500 per item or invoice?** If you made the de minimis election and the books treat it as an expense, deduct it.
+1. **Is it at or below your de minimis threshold per item or invoice?** If you made the election and the books treat it as an expense, it may be deductible.
 2. **Is it a new asset or an addition?** New equipment and additions are capitalized, then reviewed for Section 179 or bonus depreciation.
 3. **What is the unit of property?** Identify the building system or the functional equipment unit being worked on.
 4. **Does it fix a pre-existing defect, add capacity or efficiency, or materially improve quality?** If yes, it is a betterment. Capitalize.
 5. **Does it replace a major component, rebuild to like-new, or follow a casualty loss?** If yes, it is a restoration. Capitalize.
 6. **Does it change the property's use?** If yes, it is an adaptation. Capitalize.
 7. **Is it recurring work you expected to do more than once in the property's class life?** The routine maintenance safe harbor may apply.
-8. **Is the building's total spending for the year under the lesser of $10,000 or 2 percent of basis?** Consider the small taxpayer safe harbor.
+8. **Is the building's total spending for the year within the small taxpayer safe harbor cap?** If so, consider the election.
 9. **Was the work done as part of a larger project?** If so, expect to capitalize the related costs too.
 10. **Do you have documentation?** Keep the invoice, a description of what was replaced, and before-and-after notes or photos.
 
-Steps one and ten matter most in practice. The first catches the bulk of small purchases, and the last is what holds up if the IRS asks questions.
+Steps one and ten matter most in practice. The first handles many small purchases, and the last is what supports your position if the IRS asks questions. Reviewing your fixed asset schedule and expected purchases together once a year is a helpful habit.
 
-This is also an easy item to add to a [January owner meeting agenda](/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye). Reviewing last year's fixed asset schedule and next year's expected purchases together takes under an hour and prevents most surprises.
+## How our team approaches it
 
-## How we approach it at Slachta
+Slachta Accounting & Consulting Services was founded in 2005 in Stillwater, Minnesota, and works with business owners across Minnesota, Wisconsin, and nationwide. Our founder is a CPA and a member of the Minnesota Society of CPAs.
 
-Amy Slachta, CPA, a member of the Minnesota Society of CPAs, founded the firm in Stillwater in 2005. Since then, the practice has worked with dentists and specialty healthcare owners in Minnesota and Wisconsin and nationwide. The pattern we see is consistent. The classification errors rarely come from bad intent. They come from invoices coded in a hurry, an election that nobody remembered to make, or a purchase decision made in December without a view of the full-year numbers.
+Our team helps owners think through classification before a purchase is made, so decisions reflect the full-year picture. A review that fits in one meeting covers three things: the fixed asset schedule, the safe harbor elections on your latest return, and the purchases planned for the coming year.
 
-A review that fits in one meeting covers three things: the fixed asset schedule, the safe harbor elections on last year's return, and the purchases planned for the coming year.
-
-## Common Questions
-
-**What is the difference between a repair and a capital improvement?**
-
-A repair keeps property in its ordinary operating condition and is deducted in the year paid. A capital improvement is a betterment, restoration, or adaptation of the property, so its cost is added to basis and recovered through depreciation. The IRS tests the spending against the unit of property, such as a building's HVAC system or a functional piece of dental equipment.
-
-**What is the de minimis safe harbor election?**
-
-It lets a business without an audited financial statement deduct items or invoices costing $2,500 or less, instead of capitalizing them. You make the election each year by attaching a statement to a timely filed original return. The books must also treat those purchases as expenses, so your accounting and your return need to agree.
-
-**Can I deduct a new roof or HVAC system in one year?**
-
-Often, yes, but not as a repair. A roof replacement or new HVAC unit is generally capitalized under the tangible property regulations. Both can qualify for Section 179 expensing on nonresidential property, subject to the annual limit and your business income. Whether immediate expensing is the best choice depends on your income this year and in later years.
-
-**What if I classified these costs wrong in prior years?**
-
-You usually do not need to amend returns. Many tangible property corrections are made through an automatic accounting method change on Form 3115, which captures the missed or excess deductions in the current year. It is worth reviewing your fixed asset schedule before the next filing to see what applies.
-
-If you own a dental practice and have a roof, HVAC, or equipment purchase on the horizon, or just want someone to look over your fixed asset schedule and safe harbor elections, [contact us](/contact) to set up a conversation. Bring last year's return and a list of what you expect to buy. We will show you what to deduct now, what to capitalize, and what to time differently. You can also see how we work with practice owners on our [dentists page](/who-we-serve/dentists).
+If you have a roof, building system, or equipment purchase on the horizon, or would like a second set of eyes on your fixed asset schedule and safe harbor elections, [schedule a fixed asset and safe harbor review](/contact). Bring your latest return and a list of planned purchases, and our team will walk through your options with you.
