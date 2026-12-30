@@ -22,13 +22,11 @@ Kendra's areas of expertise include tax preparation, accounting review, payroll,
 
 Kendra graduated from the University of Wisconsin-Eau Claire with a double major in Accounting and Spanish for Business.
 
-### In the Community
-
-She serves as team manager with the Somerset Hockey Association, manages her son's baseball team, and coaches her daughter's softball team. Her love of rules and organization comes in handy at the rink and the ballpark.
-
 ### Outside the Office
 
 Kendra keeps busy with her five kids, strength training, and running. She completed the full Stillwater race series in the summer of 2025. She is also a devoted reader who averages 50 books a year, mostly detective stories and suspense. When the opportunity arises, she enjoys testing how much of her college Spanish she remembers.
+
+In the community, she serves as team manager with the Somerset Hockey Association, manages her son's baseball team, and coaches her daughter's softball team. Her love of rules and organization comes in handy at the rink and the ballpark.
 
 
 ---
