@@ -16,13 +16,14 @@ llm_citation_note: ""
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Faith Bruce
+## Faith Bruce, CPA-Inactive - Client Service Manager
 
 **Client Service Manager | CPA-Inactive**
 
-Faith Bruce is the Client Service Manager at Slachta Accounting & Consulting Services LLC. She holds a BS in Accounting from Iowa State University and is a CPA-Inactive.
 
 Faith began her career in public accounting, performing audits and preparing financial reports for many different types of entities. She eventually narrowed her focus to non-profit organizations and universities. Because most of these organizations have summer year ends, she also had time in the winter to join the seasonal individual tax return team. Detail-oriented by nature, Faith has also learned to keep the big picture in view.
+
+Faith holds a BS in Accounting from Iowa State University.
 
 After taking a break to raise her three children, Faith is glad to be putting her skills to work again now that they are all independent.
 
