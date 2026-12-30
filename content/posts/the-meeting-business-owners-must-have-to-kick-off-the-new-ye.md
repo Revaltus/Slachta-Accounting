@@ -1,14 +1,14 @@
 ---
 title: "January Owner Meeting Agenda for Dentists"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
-date: 2026-12-28
+date: 2027-01-01
 content_type: blog
 author: "Amy Slachta"
 excerpt: "One 90-minute meeting in January can settle owner pay, distributions, equipment purchases, and targets for your dental practice. Here is the agenda to follow."
-image: dentist-owner-planning-meeting-with-cpa.jpg
+image: slachta-cpa-dentists-january-meeting.png
 image_alt: "A practice owner and an accountant reviewing financial reports together at a conference table"
 tags: ["Dentists", "Business planning", "Owner compensation", "January planning"]
-categories: [c-2bd2c2, c-7d4e17]
+categories: [c-2bd2c2, c-f59a2c]
 meta_title: "January Business Owner Meeting Agenda for Dentists"
 meta_description: "Plan a January business owner meeting for your dental practice: review results, set targets, discuss owner pay and distributions, and leave with an action list."
 target_keyword: "January business owner meeting"
@@ -81,8 +81,6 @@ Then decide how you will track them. A monthly dashboard from your bookkeeper th
 
 This segment is often the most personal, and a CPA's guidance is especially useful here. The question is not only how much you take, but in what form and on what schedule.
 
-![A calculator and printed financial statements on a desk during owner compensation planning](/content-assets/calculator-and-financial-statements-on-desk.jpg)
-
 If your practice is taxed as an S corporation, the IRS generally expects shareholder-employees who perform services to receive reasonable compensation through payroll before taking distributions. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is the best starting point for current guidance, and your CPA can walk through how it applies to your role and facts.
 
 Then set a schedule, such as a regular monthly draw reviewed after each quarter's books, so your pay follows a rhythm your cash flow can support.
@@ -120,7 +118,7 @@ Send the list to everyone the same day, and schedule a short check-in around mid
 
 ## Book the meeting before your calendar fills
 
-Our team at Slachta Accounting & Consulting Services was founded in Stillwater, Minnesota in 2005, and our firm is led by a CPA who is a member of the Minnesota Society of CPAs. We work with dentists in Minnesota, Wisconsin, and across the country. If you would like a CPA to bring the numbers, the tax considerations, and the follow-up to your January meeting, [schedule your January planning meeting](/contact). You can also read more about [how we work with dentists](/who-we-serve/dentists) before you call.
+Our team at Slachta CPA was founded in Stillwater, Minnesota in 2005, and our firm is led by a CPA who is a member of the Minnesota Society of CPAs. We work with dentists in Minnesota, Wisconsin, and across the country. If you would like a CPA to bring the numbers, the tax considerations, and the follow-up to your January meeting, [schedule your January planning meeting](/contact). You can also read more about [how we work with dentists](/who-we-serve/dentists) before you call.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
