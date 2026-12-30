@@ -16,6 +16,7 @@ secondary_keywords: ["December small business tax audit", "year-end bookkeeping 
 canonical_url: https://www.slachtacpa.com/resources/the-december-business-admin-audit-back-office-checks-to-fini
 schema_markup: "FAQPage"
 answer_block: "A year-end business admin checklist for dentists covers account reconciliations, worker classification, vendor W-9s and 1099 readiness, payroll and owner pay review, equipment in-service documentation, and entity filings. Working through these before December 31 helps your W-2 and 1099 forms get ready for the January filing deadlines and helps your books support what you file."
+faq_block: [{"question":"Do dentists have to issue a 1099 to every vendor?","answer":"No. A 1099-NEC generally applies to certain payments for services made to unincorporated individuals and partnerships above the reporting threshold, and to attorneys. Payments for goods such as supplies are often treated differently. A W-9 on file helps you see which category each vendor falls into, and your CPA can confirm."},{"question":"Is an associate dentist an employee or a contractor?","answer":"It depends on the facts of the relationship, not only the label in an agreement. The IRS looks at behavioral control, financial control, and the relationship between the parties. Because every practice is different, review the IRS guidance and talk with your CPA or an employment attorney before deciding."},{"question":"What should I do if I think a worker was classified incorrectly?","answer":"Start by documenting the facts of the working relationship, then talk with your CPA or an employment attorney before changing anything. The IRS offers resources for employers reviewing classification, and timing and state rules can matter. Reviewing in December gives you time to plan before filing season."},{"question":"Why does a credit card payment to a vendor not get a 1099-NEC?","answer":"Payments made by credit card or through a third-party network are generally reported by the payment processor on Form 1099-K. That is why it helps to know which payments went through which channel before you prepare forms. Confirm the details against current IRS instructions."},{"question":"What equipment records should I keep for a December purchase?","answer":"Keep the invoice, the delivery record, and a note showing the date the equipment was placed in service. Equipment generally needs to be placed in service, not just ordered or delivered, to be deducted for the year. Your CPA can advise on how your purchase is treated."},{"question":"Do Minnesota businesses have annual entity filings?","answer":"Minnesota businesses generally file an annual renewal with the Secretary of State, due by December 31. Confirm that your registered agent and office are current, any professional corporation or PLLC filings are up to date, and your Wisconsin registration is in good standing if you practice there."},{"question":"When should I start a year-end admin review?","answer":"Many practices start in the first week of December, or earlier if bookkeeping is behind. Reconciliations often take the longest and later steps build on them. Finishing by mid-December leaves time for a short review meeting before the holidays."}]
 ---
 December is a busy month for dental practices, and equipment purchases and retirement contributions often get the most attention. Those matter. Alongside them, a short review of your back-office records can make January smoother. Worker classification, vendor W-9s, merchant account reconciliations, and payroll setup are good places to look.
 
@@ -87,3 +88,27 @@ Year-end is also a good time to decide what goes into long-term storage. Keep fi
 ## Finish December ready for January
 
 When your books are reconciled and your workers and vendors are documented, your January review can focus on results and planning. If you would like a second set of eyes before year-end, our team can help with reconciliations, payroll setup review, and W-2 and 1099 preparation. [Schedule a year-end admin review](/contact) with Slachta CPA.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Do dentists have to issue a 1099 to every vendor?**
+A: No. A 1099-NEC generally applies to certain payments for services made to unincorporated individuals and partnerships above the reporting threshold, and to attorneys. Payments for goods such as supplies are often treated differently. A W-9 on file helps you see which category each vendor falls into, and your CPA can confirm.
+
+**Q: Is an associate dentist an employee or a contractor?**
+A: It depends on the facts of the relationship, not only the label in an agreement. The IRS looks at behavioral control, financial control, and the relationship between the parties. Because every practice is different, review the IRS guidance and talk with your CPA or an employment attorney before deciding.
+
+**Q: What should I do if I think a worker was classified incorrectly?**
+A: Start by documenting the facts of the working relationship, then talk with your CPA or an employment attorney before changing anything. The IRS offers resources for employers reviewing classification, and timing and state rules can matter. Reviewing in December gives you time to plan before filing season.
+
+**Q: Why does a credit card payment to a vendor not get a 1099-NEC?**
+A: Payments made by credit card or through a third-party network are generally reported by the payment processor on Form 1099-K. That is why it helps to know which payments went through which channel before you prepare forms. Confirm the details against current IRS instructions.
+
+**Q: What equipment records should I keep for a December purchase?**
+A: Keep the invoice, the delivery record, and a note showing the date the equipment was placed in service. Equipment generally needs to be placed in service, not just ordered or delivered, to be deducted for the year. Your CPA can advise on how your purchase is treated.
+
+**Q: Do Minnesota businesses have annual entity filings?**
+A: Minnesota businesses generally file an annual renewal with the Secretary of State, due by December 31. Confirm that your registered agent and office are current, any professional corporation or PLLC filings are up to date, and your Wisconsin registration is in good standing if you practice there.
+
+**Q: When should I start a year-end admin review?**
+A: Many practices start in the first week of December, or earlier if bookkeeping is behind. Reconciliations often take the longest and later steps build on them. Finishing by mid-December leaves time for a short review meeting before the holidays.
