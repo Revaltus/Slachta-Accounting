@@ -49,67 +49,49 @@ A practical approach is to identify the gap that matters most, find the person c
 
 ## How the tax code makes training cheaper
 
-Three separate rules can apply, and they stack in useful ways.
+Three separate rules may apply, and each has its own requirements.
 
-**Ordinary business deduction.** Training that maintains or improves skills your employee already uses in the job is generally deductible as an ordinary and necessary business expense. Continuing education for a hygienist, a software course for your billing coordinator, and a leadership program for your office manager all fit. Training that qualifies someone for a new trade or business is a different story, so document how each course connects to the person's current role.
+**Ordinary business deduction.** Training that maintains or improves skills an employee already uses in the job is generally deductible as an ordinary and necessary business expense. Training that qualifies someone for a new trade or business is treated differently, so it helps to document how each course connects to the person's current role.
 
-**Educational assistance under Section 127.** An employer can provide up to $5,250 per employee per year in educational assistance that is tax-free to the employee. That covers tuition, fees, books, and supplies, and the employer deducts it. Because the benefit is excluded from wages, neither you nor the employee pays payroll tax on it. On $5,250, the employer-side FICA savings alone is about $400. Two requirements catch practices off guard:
+**Educational assistance under Section 127.** An employer can provide educational assistance that is tax-free to the employee under a written plan. The current annual limit is $5,250 per employee, and the employer generally deducts the cost. Two requirements are worth knowing:
 
-- The program must be in writing and cannot favor highly compensated employees.
-- Owners who hold more than 5 percent of the practice cannot receive more than 5 percent of the total benefits paid under the plan. A dentist taking a course under the plan is possible, but the math limits it.
+- The plan must be in writing and cannot favor highly compensated employees.
+- Owners who hold more than 5 percent of the business cannot receive more than 5 percent of the total benefits paid under the plan.
 
-**Working condition fringe.** Job-related training that would be deductible if the employee paid for it personally can be treated as a working condition fringe benefit. It has no dollar cap, which makes it the better fit for expensive, role-specific courses that exceed $5,250.
+**Working condition fringe.** Job-related training that would be deductible if the employee paid for it personally may be treated as a working condition fringe benefit, which is not limited by the Section 127 dollar amount.
 
-The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good starting point for the employer rules, and your CPA should confirm which bucket each course lands in before you pay for it. The tax treatment depends on the paperwork, so decide first and document it, rather than sorting it out in March.
+The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good starting point for the employer rules. Limits and rules can change, so confirm the current guidance with your tax advisor and document your plan before you pay for training.
 
 ## Credits and grants: what exists and what does not
 
-It helps to be straightforward here, because plenty of online content overpromises. There is no broad federal tax credit for training your existing staff. The Work Opportunity Tax Credit is tied to hiring from certain targeted groups, so it can help when you backfill an entry-level role but does nothing for upskilling.
+Online content sometimes overpromises here, so it is worth being clear. There is no broad federal tax credit for training your existing staff. The Work Opportunity Tax Credit relates to hiring from certain targeted groups, so it does not apply to upskilling current employees.
 
-The more useful money tends to be at the state level. Minnesota and Wisconsin have both funded workforce training grants, apprenticeship and dual-training programs, and technical college partnerships over the years. Programs, caps, and eligibility change, and some target manufacturing or other industries rather than healthcare offices. Check the current offerings through the Minnesota Department of Employment and Economic Development, the Minnesota Department of Labor and Industry, and the Wisconsin Department of Workforce Development before you assume a program applies. The [SBA's guidance on hiring and managing employees](https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees) also points to federal and state resources worth a look.
+State programs may be more relevant. Many states, including Minnesota and Wisconsin, have offered workforce training grants, apprenticeship programs, and technical college partnerships. Programs and eligibility change, so check current offerings with the Minnesota Department of Employment and Economic Development, the Minnesota Department of Labor and Industry, or the Wisconsin Department of Workforce Development. The [SBA's guidance on hiring and managing employees](https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees) also points to federal and state resources.
 
-Amy Slachta, CPA, a member of the Minnesota Society of CPAs, has worked with business owners from Stillwater since 2005. A pattern she sees often is that the grant is a bonus, not the plan. Build the training budget so it works without the grant, then treat any award as upside.
+Our team suggests building a training budget that works without a grant, then treating any award as a welcome bonus.
 
 ## Put training in the budget and measure it
 
 Training that lives in a vague intention gets cut the first slow month. Training that has a line in the budget gets done.
 
-![Accountant and practice owner reviewing a budget on a laptop together](/content-assets/accountant-reviewing-budget-with-owner.jpg)
+Consider setting aside an amount that fits your cash flow for training and credentialing, and put it in your monthly budget rather than only an annual wish list. That way your books show what you planned against what you spent. This is the kind of work our [advisory services](/what-we-do/advisory-services) support, including cash flow forecasting and KPI tracking.
 
-A practice with $600,000 in annual payroll might set aside 2 percent, or $12,000, for training and credentialing. That is enough to fund one significant course, a handful of continuing education seats, and a Section 127 plan with room to spare. Put it in your monthly budget, not just your annual wish list, so your books show what you planned against what you spent. This is the kind of work our [advisory services](/what-we-do/advisory-services) support, including cash flow forecasting and KPI tracking.
+Then track a few measures each quarter:
 
-Then track a few numbers each quarter:
+- Staff turnover and average time to fill an open role
+- Overtime hours as a share of total hours
+- Productivity or output per team member
+- Customer or client retention
+- Accounts receivable aging
 
-- Staff turnover rate and average days to fill an open role
-- Overtime hours as a percentage of total hours
-- Hygiene schedule fill rate
-- Production per hour for hygiene and doctor time
-- Accounts receivable over 60 days
-
-If you hold an annual planning session, the [January owner meeting agenda for dentists](/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye) is a natural place to set the training budget and pick the one or two roles you want to grow into next.
+An annual planning session is a natural time to set the training budget and choose the roles you want to grow next.
 
 ## Protect the investment without souring the relationship
 
-The common worry is simple: what if I pay for the course and she leaves? It is a fair concern, and there are reasonable answers.
+A common and fair question is what happens if you pay for training and the employee leaves. Some owners tie pay increases to completed credentials, so the raise follows the new skill. Others use a repayment agreement, which an employment attorney should review since rules vary by state. Training can also show a clear path forward, which many employees value.
 
-Tie raises to completed credentials so the pay increase follows the new skill. Consider a repayment agreement that declines over 12 to 24 months if the employee leaves, and have an employment attorney review it, since enforceability rules vary by state. Most important, use the training to show a path. People rarely leave a practice where they can see their next step and their next raise. They leave when they cannot.
-
-Payroll mechanics matter too. Raises, Section 127 benefits, and any reimbursements need to be coded correctly so your W-2s and payroll tax filings are accurate. Our [payroll services](/what-we-do/payroll-services) team handles that setup for dental and other service practices, so the tax-free treatment holds up if anyone ever asks.
-
-## Common Questions
-
-**Is employee training tax deductible for a dental practice?**
-
-Yes, in most cases. Training that maintains or improves skills for an employee's current role is generally deductible as an ordinary business expense. Training that qualifies someone for an entirely new profession is not. Keep the course description, the invoice, and a note tying it to the person's job.
-
-**How does Section 127 work for a small dental office?**
-
-Section 127 lets you provide up to $5,250 per employee per year in tax-free educational assistance under a written, nondiscriminatory plan. The practice deducts the cost, and the employee owes no income or payroll tax on it. Owners with more than 5 percent of the practice are limited to 5 percent of total benefits.
-
-**Is upskilling cheaper than hiring during a labor shortage?**
-
-Often, yes. In the illustration above, a hygienist vacancy runs about $52,500 including lost production, while upskilling an assistant costs about $10,700 in year one. Your numbers will differ, so the right comparison uses your production per day, your recruiting costs, and the raise you can sustain.
+Payroll mechanics matter too. Raises, educational assistance, and reimbursements need to be recorded correctly so your W-2s and payroll tax filings are accurate. Our [payroll services](/what-we-do/payroll-services) team can help with that setup.
 
 ## Build the team you need with the people you have
 
-If you want to see what a vacancy is costing your practice and what a training plan would look like on your actual numbers, [contact Slachta CPA](/contact). We will review your payroll, production, and cash flow, and help you decide where upskilling beats another round of job postings.
+If you would like to see how a training plan could fit your budget and cash flow, [book a training budget conversation](/contact) with our team. We will review your payroll and financials with you and help you weigh your options.
